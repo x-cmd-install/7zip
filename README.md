@@ -37,22 +37,22 @@ Total: **266,788** lines of code across **1098** files in the top 5 languages.
 
 ## Popularity
 
-- **Stars**: 4,830 · **Forks**: 543 · **Open issues**: 255 · **Contributors**: 1
+- **Stars**: 4,835 · **Forks**: 544 · **Open issues**: 255 · **Contributors**: 1
 
 ## Totals (cumulative)
 
-- **Releases**: 18 · **Merged PRs**: 0 · **Open PRs**: 42 · **Closed issues**: 50 · **Open issues**: 205 · **Commits**: 22
+- **Releases**: 18 · **Merged PRs**: 0 · **Open PRs**: 43 · **Closed issues**: 50 · **Open issues**: 205 · **Commits**: 22
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-16 | 0 | 0 | 7 | 0 | 27 | 0 |
-| last60d | 2026-10-17 | 2 | 0 | 15 | 3 | 36 | 5 |
-| 90d | 2026-09-17 | 3 | 0 | 16 | 4 | 42 | 6 |
-| last180d | 2026-06-19 | 5 | 0 | 23 | 6 | 58 | 8 |
-| 360d | 2025-12-21 | 7 | 0 | 30 | 12 | 93 | 10 |
-| last720d | 2024-12-26 | 9 | 0 | 39 | 33 | 162 | 12 |
+| 30d | 2026-11-17 | 0 | 0 | 8 | 0 | 27 | 0 |
+| last60d | 2026-10-18 | 2 | 0 | 16 | 3 | 35 | 5 |
+| 90d | 2026-09-18 | 3 | 0 | 17 | 4 | 42 | 6 |
+| last180d | 2026-06-20 | 5 | 0 | 24 | 6 | 58 | 8 |
+| 360d | 2025-12-22 | 7 | 0 | 31 | 12 | 93 | 10 |
+| last720d | 2024-12-27 | 9 | 0 | 40 | 33 | 162 | 12 |
 
 ## Release assets
 
@@ -85,4 +85,4 @@ Install metadata for 7zip lives in the [x-cmd/install](https://github.com/x-cmd/
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261216.yml` · 2026-12-16T14:23:27Z._
+_Snapshot: `data/card/261217.yml` · 2026-12-17T06:53:38Z._
