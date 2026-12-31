@@ -14,13 +14,13 @@ x install 7zip
 
 ## Code insight
 
-Total: **266,788** lines of code across **1098** files in the top 5 languages.
+Total: **267,755** lines of code across **1098** files in the top 5 languages.
 
 | Language | Code | Comments | Blanks | Files |
 |----------|-----:|---------:|-------:|------:|
-| Cpp | 185,331 | 28,425 | 31,612 | 438 |
-| C | 37,022 | 5,505 | 7,092 | 73 |
-| CHeader | 34,255 | 7,177 | 10,108 | 488 |
+| Cpp | 186,111 | 28,673 | 31,578 | 438 |
+| C | 37,153 | 5,531 | 7,083 | 73 |
+| CHeader | 34,311 | 7,199 | 10,122 | 488 |
 | Makefile | 5,171 | 145 | 759 | 89 |
 | Assembly | 3,722 | 447 | 1,072 | 10 |
 
@@ -31,50 +31,50 @@ Total: **266,788** lines of code across **1098** files in the top 5 languages.
 
 ## Release
 
-- **Latest**: `26.06` (2026-11-07)
-- **Last commit**: 2026-11-07
+- **Latest**: `26.07` (2026-12-30)
+- **Last commit**: 2026-12-30
 - **Assets in release**: 17
 
 ## Popularity
 
-- **Stars**: 4,941 · **Forks**: 565 · **Open issues**: 257 · **Contributors**: 1
+- **Stars**: 4,968 · **Forks**: 568 · **Open issues**: 259 · **Contributors**: 1
 
 ## Totals (cumulative)
 
-- **Releases**: 18 · **Merged PRs**: 0 · **Open PRs**: 43 · **Closed issues**: 50 · **Open issues**: 207 · **Commits**: 22
+- **Releases**: 19 · **Merged PRs**: 0 · **Open PRs**: 43 · **Closed issues**: 50 · **Open issues**: 209 · **Commits**: 23
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-30 | 0 | 0 | 7 | 0 | 5 | 0 |
-| last60d | 2026-10-31 | 1 | 0 | 13 | 3 | 34 | 4 |
-| 90d | 2026-10-01 | 3 | 0 | 17 | 4 | 43 | 6 |
-| last180d | 2026-07-03 | 4 | 0 | 23 | 5 | 56 | 7 |
-| 360d | 2026-01-04 | 7 | 0 | 30 | 12 | 94 | 10 |
-| last720d | 2025-01-09 | 9 | 0 | 40 | 31 | 163 | 12 |
+| 30d | 2026-12-01 | 1 | 0 | 7 | 0 | 7 | 1 |
+| last60d | 2026-11-01 | 2 | 0 | 13 | 3 | 36 | 5 |
+| 90d | 2026-10-02 | 4 | 0 | 17 | 4 | 45 | 7 |
+| last180d | 2026-07-04 | 5 | 0 | 23 | 5 | 58 | 8 |
+| 360d | 2026-01-05 | 8 | 0 | 30 | 12 | 96 | 11 |
+| last720d | 2025-01-10 | 10 | 0 | 40 | 31 | 165 | 13 |
 
 ## Release assets
 
 | Asset | Size | Target |
 |-------|-----:|--------|
-| [7z2606-arm.exe](https://github.com/ip7z/7zip/releases/download/26.06/7z2606-arm.exe) | 1.6 MiB | `other` |
-| [7z2606-arm64.exe](https://github.com/ip7z/7zip/releases/download/26.06/7z2606-arm64.exe) | 1.5 MiB | `other` |
-| [7z2606-extra.7z](https://github.com/ip7z/7zip/releases/download/26.06/7z2606-extra.7z) | 1.7 MiB | `other` |
-| [7z2606-linux-arm.tar.xz](https://github.com/ip7z/7zip/releases/download/26.06/7z2606-linux-arm.tar.xz) | 1.2 MiB | `native/linux/arm` |
-| [7z2606-linux-arm64.tar.xz](https://github.com/ip7z/7zip/releases/download/26.06/7z2606-linux-arm64.tar.xz) | 1.3 MiB | `native/linux/arm64` |
-| [7z2606-linux-x64.tar.xz](https://github.com/ip7z/7zip/releases/download/26.06/7z2606-linux-x64.tar.xz) | 1.5 MiB | `other` |
-| [7z2606-linux-x86.tar.xz](https://github.com/ip7z/7zip/releases/download/26.06/7z2606-linux-x86.tar.xz) | 1.6 MiB | `other` |
-| [7z2606-mac-x64.tar.xz](https://github.com/ip7z/7zip/releases/download/26.06/7z2606-mac-x64.tar.xz) | 1001.2 KiB | `other` |
-| [7z2606-mac.tar.xz](https://github.com/ip7z/7zip/releases/download/26.06/7z2606-mac.tar.xz) | 943.1 KiB | `other` |
-| [7z2606-src.7z](https://github.com/ip7z/7zip/releases/download/26.06/7z2606-src.7z) | 1.5 MiB | `other` |
-| [7z2606-src.tar.xz](https://github.com/ip7z/7zip/releases/download/26.06/7z2606-src.tar.xz) | 1.5 MiB | `other` |
-| [7z2606-x64.exe](https://github.com/ip7z/7zip/releases/download/26.06/7z2606-x64.exe) | 1.6 MiB | `other` |
-| [7z2606-x64.msi](https://github.com/ip7z/7zip/releases/download/26.06/7z2606-x64.msi) | 1.9 MiB | `other` |
-| [7z2606.exe](https://github.com/ip7z/7zip/releases/download/26.06/7z2606.exe) | 1.3 MiB | `other` |
-| [7z2606.msi](https://github.com/ip7z/7zip/releases/download/26.06/7z2606.msi) | 1.5 MiB | `other` |
-| [7zr.exe](https://github.com/ip7z/7zip/releases/download/26.06/7zr.exe) | 586.0 KiB | `other` |
-| [lzma2606.7z](https://github.com/ip7z/7zip/releases/download/26.06/lzma2606.7z) | 1.7 MiB | `other` |
+| [7z2607-arm.exe](https://github.com/ip7z/7zip/releases/download/26.07/7z2607-arm.exe) | 1.6 MiB | `other` |
+| [7z2607-arm64.exe](https://github.com/ip7z/7zip/releases/download/26.07/7z2607-arm64.exe) | 1.5 MiB | `other` |
+| [7z2607-extra.7z](https://github.com/ip7z/7zip/releases/download/26.07/7z2607-extra.7z) | 1.7 MiB | `other` |
+| [7z2607-linux-arm.tar.xz](https://github.com/ip7z/7zip/releases/download/26.07/7z2607-linux-arm.tar.xz) | 1.2 MiB | `native/linux/arm` |
+| [7z2607-linux-arm64.tar.xz](https://github.com/ip7z/7zip/releases/download/26.07/7z2607-linux-arm64.tar.xz) | 1.3 MiB | `native/linux/arm64` |
+| [7z2607-linux-x64.tar.xz](https://github.com/ip7z/7zip/releases/download/26.07/7z2607-linux-x64.tar.xz) | 1.5 MiB | `other` |
+| [7z2607-linux-x86.tar.xz](https://github.com/ip7z/7zip/releases/download/26.07/7z2607-linux-x86.tar.xz) | 1.6 MiB | `other` |
+| [7z2607-mac-x64.tar.xz](https://github.com/ip7z/7zip/releases/download/26.07/7z2607-mac-x64.tar.xz) | 1005.0 KiB | `other` |
+| [7z2607-mac.tar.xz](https://github.com/ip7z/7zip/releases/download/26.07/7z2607-mac.tar.xz) | 946.9 KiB | `other` |
+| [7z2607-src.7z](https://github.com/ip7z/7zip/releases/download/26.07/7z2607-src.7z) | 1.5 MiB | `other` |
+| [7z2607-src.tar.xz](https://github.com/ip7z/7zip/releases/download/26.07/7z2607-src.tar.xz) | 1.5 MiB | `other` |
+| [7z2607-x64.exe](https://github.com/ip7z/7zip/releases/download/26.07/7z2607-x64.exe) | 1.6 MiB | `other` |
+| [7z2607-x64.msi](https://github.com/ip7z/7zip/releases/download/26.07/7z2607-x64.msi) | 1.9 MiB | `other` |
+| [7z2607.exe](https://github.com/ip7z/7zip/releases/download/26.07/7z2607.exe) | 1.3 MiB | `other` |
+| [7z2607.msi](https://github.com/ip7z/7zip/releases/download/26.07/7z2607.msi) | 1.5 MiB | `other` |
+| [7zr.exe](https://github.com/ip7z/7zip/releases/download/26.07/7zr.exe) | 587.5 KiB | `other` |
+| [lzma2607.7z](https://github.com/ip7z/7zip/releases/download/26.07/lzma2607.7z) | 1.7 MiB | `other` |
 
 ## Improve this data
 
@@ -85,4 +85,4 @@ Install metadata for 7zip lives in the [x-cmd/install](https://github.com/x-cmd/
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261230.yml` · 2026-12-30T07:24:50Z._
+_Snapshot: `data/card/261231.yml` · 2026-12-31T07:45:12Z._
