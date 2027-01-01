@@ -67,7 +67,7 @@
       "state": "uploaded",
       "size": 1666439,
       "digest": "sha256:876ca8c6ca72a0ee9be64874cb9f11e4d7fa964533544b771a80ac18c2eb7a76",
-      "download_count": 516,
+      "download_count": 836,
       "created_at": "2026-12-30T09:41:00Z",
       "updated_at": "2026-12-30T09:41:04Z",
       "browser_download_url": "https://github.com/ip7z/7zip/releases/download/26.07/7z2607-arm.exe"
@@ -103,7 +103,7 @@
       "state": "uploaded",
       "size": 1595487,
       "digest": "sha256:bec93af5b000d67803afe3190fff6d4194132fadd77aaf1719eeedbd86b54178",
-      "download_count": 15269,
+      "download_count": 30661,
       "created_at": "2026-12-30T09:41:04Z",
       "updated_at": "2026-12-30T09:41:07Z",
       "browser_download_url": "https://github.com/ip7z/7zip/releases/download/26.07/7z2607-arm64.exe"
@@ -139,7 +139,7 @@
       "state": "uploaded",
       "size": 1762855,
       "digest": "sha256:085ccc68e773f0ab98de0cd67460f1cc942c43302182e1c03f2b909de7886f4b",
-      "download_count": 6526,
+      "download_count": 11981,
       "created_at": "2026-12-30T09:41:07Z",
       "updated_at": "2026-12-30T09:41:10Z",
       "browser_download_url": "https://github.com/ip7z/7zip/releases/download/26.07/7z2607-extra.7z"
@@ -175,7 +175,7 @@
       "state": "uploaded",
       "size": 1215212,
       "digest": "sha256:a40b162395bcbf1199e6cb96a9dd4758a9f29e5569b8b188fe0b32887fadbd21",
-      "download_count": 919,
+      "download_count": 1761,
       "created_at": "2026-12-30T09:41:10Z",
       "updated_at": "2026-12-30T09:41:11Z",
       "browser_download_url": "https://github.com/ip7z/7zip/releases/download/26.07/7z2607-linux-arm.tar.xz"
@@ -211,7 +211,7 @@
       "state": "uploaded",
       "size": 1321580,
       "digest": "sha256:0258c6db458e72ea7bdcf7537f5ea7a0668b6427dd87858aebec715a31d6149b",
-      "download_count": 1189,
+      "download_count": 2356,
       "created_at": "2026-12-30T09:41:11Z",
       "updated_at": "2026-12-30T09:41:12Z",
       "browser_download_url": "https://github.com/ip7z/7zip/releases/download/26.07/7z2607-linux-arm64.tar.xz"
@@ -247,7 +247,7 @@
       "state": "uploaded",
       "size": 1576456,
       "digest": "sha256:727abe35ce156da6eb45c369467e2d10ca22939b647fe5c011745d9556a55615",
-      "download_count": 5917,
+      "download_count": 11625,
       "created_at": "2026-12-30T09:41:11Z",
       "updated_at": "2026-12-30T09:41:12Z",
       "browser_download_url": "https://github.com/ip7z/7zip/releases/download/26.07/7z2607-linux-x64.tar.xz"
@@ -283,7 +283,7 @@
       "state": "uploaded",
       "size": 1714044,
       "digest": "sha256:7da8cc9918df03d19a4319e818d5cd80df14ad870af6e9a83c7bf5906fdf1d92",
-      "download_count": 945,
+      "download_count": 1788,
       "created_at": "2026-12-30T09:41:12Z",
       "updated_at": "2026-12-30T09:41:17Z",
       "browser_download_url": "https://github.com/ip7z/7zip/releases/download/26.07/7z2607-linux-x86.tar.xz"
@@ -319,7 +319,7 @@
       "state": "uploaded",
       "size": 1029108,
       "digest": "sha256:83490a0d33191e104116c885673b9f1174e78884e70d981dbdc513e027dac359",
-      "download_count": 1210,
+      "download_count": 2328,
       "created_at": "2026-12-30T09:41:20Z",
       "updated_at": "2026-12-30T09:41:20Z",
       "browser_download_url": "https://github.com/ip7z/7zip/releases/download/26.07/7z2607-mac-x64.tar.xz"
@@ -355,7 +355,7 @@
       "state": "uploaded",
       "size": 969612,
       "digest": "sha256:c3278c141c50d4dbd3a6e884a88ef25802f1b64bdbdd49ee1525c180c58cf400",
-      "download_count": 2854,
+      "download_count": 5515,
       "created_at": "2026-12-30T09:41:17Z",
       "updated_at": "2026-12-30T09:41:20Z",
       "browser_download_url": "https://github.com/ip7z/7zip/releases/download/26.07/7z2607-mac.tar.xz"
@@ -391,7 +391,7 @@
       "state": "uploaded",
       "size": 1563044,
       "digest": "sha256:15ffd4ddbb2e161c2e42c620bedd5683767612694e8ff2599c464cbbfdead5c0",
-      "download_count": 1153,
+      "download_count": 2072,
       "created_at": "2026-12-30T09:41:20Z",
       "updated_at": "2026-12-30T09:41:21Z",
       "browser_download_url": "https://github.com/ip7z/7zip/releases/download/26.07/7z2607-src.7z"
@@ -427,7 +427,7 @@
       "state": "uploaded",
       "size": 1576004,
       "digest": "sha256:f1ed25ecc098873afa6de38ebc19c796920f43b28521cd93019a4141da9bebe7",
-      "download_count": 1168,
+      "download_count": 2288,
       "created_at": "2026-12-30T09:41:21Z",
       "updated_at": "2026-12-30T09:41:22Z",
       "browser_download_url": "https://github.com/ip7z/7zip/releases/download/26.07/7z2607-src.tar.xz"
@@ -463,7 +463,7 @@
       "state": "uploaded",
       "size": 1662272,
       "digest": "sha256:8e060d5a418d7f546bfe731676c8eccf7955f529f17b15a33bf4059200c37e49",
-      "download_count": 204064,
+      "download_count": 439160,
       "created_at": "2026-12-30T09:41:22Z",
       "updated_at": "2026-12-30T09:41:23Z",
       "browser_download_url": "https://github.com/ip7z/7zip/releases/download/26.07/7z2607-x64.exe"
@@ -499,7 +499,7 @@
       "state": "uploaded",
       "size": 2006528,
       "digest": "sha256:0b3eed0aafd44d1a22052d84f487ab563fc05ba46260c3181436f2b9f4c3b82b",
-      "download_count": 115646,
+      "download_count": 238031,
       "created_at": "2026-12-30T09:41:23Z",
       "updated_at": "2026-12-30T09:41:24Z",
       "browser_download_url": "https://github.com/ip7z/7zip/releases/download/26.07/7z2607-x64.msi"
@@ -535,7 +535,7 @@
       "state": "uploaded",
       "size": 1363342,
       "digest": "sha256:7c6d5ef34280b52054b140a7879556bb355e409ca78614f5f93069b2bfe73506",
-      "download_count": 15334,
+      "download_count": 37243,
       "created_at": "2026-12-30T09:40:57Z",
       "updated_at": "2026-12-30T09:40:59Z",
       "browser_download_url": "https://github.com/ip7z/7zip/releases/download/26.07/7z2607.exe"
@@ -571,7 +571,7 @@
       "state": "uploaded",
       "size": 1574912,
       "digest": "sha256:003ecddbc16b91045c670c18fd1f1653b9f4e53d9b5eebb10e4c25f41aae8986",
-      "download_count": 7274,
+      "download_count": 18622,
       "created_at": "2026-12-30T09:40:59Z",
       "updated_at": "2026-12-30T09:41:00Z",
       "browser_download_url": "https://github.com/ip7z/7zip/releases/download/26.07/7z2607.msi"
@@ -607,7 +607,7 @@
       "state": "uploaded",
       "size": 601600,
       "digest": "sha256:62eaefc9b69b9e9946438f552ba465521988c10611ed5e703e6bbb15747f2beb",
-      "download_count": 5983,
+      "download_count": 11892,
       "created_at": "2026-12-30T09:41:24Z",
       "updated_at": "2026-12-30T09:41:24Z",
       "browser_download_url": "https://github.com/ip7z/7zip/releases/download/26.07/7zr.exe"
@@ -643,7 +643,7 @@
       "state": "uploaded",
       "size": 1791089,
       "digest": "sha256:bdea43c68b8b9aabe38b7c7f4ceac5a837ff3bfffa0fa69cdf71f17e3334b609",
-      "download_count": 1278,
+      "download_count": 2240,
       "created_at": "2026-12-30T09:41:24Z",
       "updated_at": "2026-12-30T09:41:25Z",
       "browser_download_url": "https://github.com/ip7z/7zip/releases/download/26.07/lzma2607.7z"
@@ -654,13 +654,13 @@
   "body": "### 7-Zip 26.07\r\n- Improved support for ISO, CRAMFS and CPIO archives.\r\n- Some bugs and vulnerabilities were fixed.\r\n",
   "reactions": {
     "url": "https://api.github.com/repos/ip7z/7zip/releases/503710860/reactions",
-    "total_count": 75,
-    "+1": 35,
+    "total_count": 88,
+    "+1": 45,
     "-1": 0,
     "laugh": 4,
     "hooray": 9,
     "confused": 0,
-    "heart": 14,
+    "heart": 17,
     "rocket": 9,
     "eyes": 4
   }
