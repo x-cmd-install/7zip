@@ -1,0 +1,145 @@
+about:
+  description: "7-Zip"
+  license: NOASSERTION
+  homepage: 
+  head: c1cca6e
+  archived: false
+  latestVersion: "26.07"
+  latestRelease: "26.07"
+  latestPrerelease: ""
+  collectedAt: 2027-01-02T07:17:56Z
+timeline:
+  created: 2022-03-05
+  lastCommit: 2026-12-30
+  lastVersion: 2026-12-30
+  lastRelease: 2026-12-30
+  lastPrerelease: 
+popularity:
+  star: 4993
+  watcher: 56
+  fork: 572
+  release: 19
+  contributor: 1
+  pullRequest: 58
+  issue: 260
+language:
+  C++: 7112103
+  C: 1620043
+  Assembly: 160573
+  Makefile: 129934
+totalBytes: 9022653
+recent:
+  last30d:
+    since: 2026-12-03
+    release: 1
+    mergedPR: 0
+    openPR: 7
+    closedIssue: 0
+    openIssue: 7
+    commit: 1
+  last60d:
+    since: 2026-11-03
+    release: 2
+    mergedPR: 0
+    openPR: 13
+    closedIssue: 2
+    openIssue: 36
+    commit: 5
+  last90d:
+    since: 2026-10-04
+    release: 4
+    mergedPR: 0
+    openPR: 17
+    closedIssue: 4
+    openIssue: 46
+    commit: 7
+  last180d:
+    since: 2026-07-06
+    release: 5
+    mergedPR: 0
+    openPR: 23
+    closedIssue: 5
+    openIssue: 58
+    commit: 8
+  last360d:
+    since: 2026-01-07
+    release: 8
+    mergedPR: 0
+    openPR: 29
+    closedIssue: 12
+    openIssue: 97
+    commit: 11
+  last720d:
+    since: 2025-01-12
+    release: 10
+    mergedPR: 0
+    openPR: 39
+    closedIssue: 31
+    openIssue: 166
+    commit: 13
+total:
+  release: 19
+  mergedPR: 0
+  openPR: 42
+  closedIssue: 50
+  openIssue: 210
+  commit: 23
+---
+path: /home/runner/.x-repo/github.com/ip7z/7zip
+collectedAt: 2027-01-02T07:17:58Z
+loc:
+  Cpp:
+    code: 186111
+    comments: 28673
+    blanks: 31578
+    files: 438
+  C:
+    code: 37153
+    comments: 5531
+    blanks: 7083
+    files: 73
+  CHeader:
+    code: 34311
+    comments: 7199
+    blanks: 10122
+    files: 488
+  Makefile:
+    code: 5171
+    comments: 145
+    blanks: 759
+    files: 89
+  Assembly:
+    code: 3722
+    comments: 447
+    blanks: 1072
+    files: 10
+  AssemblyGAS:
+    code: 1223
+    comments: 132
+    blanks: 319
+    files: 2
+  ModuleDef:
+    code: 64
+    comments: 16
+    blanks: 16
+    files: 7
+  Markdown:
+    code: 0
+    comments: 2
+    blanks: 0
+    files: 1
+  Text:
+    code: 0
+    comments: 2528
+    blanks: 787
+    files: 10
+total:
+  code: 267755
+  comments: 44673
+  blanks: 51736
+  files: 1118
+---
+
+---
+  - 7zz
+  - 7zzs

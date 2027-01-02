@@ -1,3 +1,346 @@
+- repo: aixtoolbox
+  srcname: 7zip
+  visiblename: 7zip
+  version: "26.06"
+  origversion: 26.06-1
+  status: outdated
+  summary: A file archiver
+  licenses:
+    - LGPL-2.1-or-later AND BSD-3-Clause AND BSD-2-Clause AND LicenseRef-Fedora-Public-Domain
+  categories:
+    - Unspecified
+- repo: alpine_3_25
+  subrepo: main
+  srcname: 7zip
+  binname: 7zip
+  visiblename: 7zip
+  version: "26.06"
+  origversion: 26.06-r0
+  status: outdated
+  summary: File archiver with a high compression ratio
+  maintainers:
+    - achill@achill.org
+  licenses:
+    - LGPL-2.0-only
+- repo: alpine_3_25
+  subrepo: main
+  srcname: 7zip
+  binname: 7zip-doc
+  visiblename: 7zip-doc
+  version: "26.06"
+  origversion: 26.06-r0
+  status: outdated
+  summary: File archiver with a high compression ratio (documentation)
+  maintainers:
+    - achill@achill.org
+  licenses:
+    - LGPL-2.0-only
+- repo: alpine_edge
+  subrepo: main
+  srcname: 7zip
+  binname: 7zip
+  visiblename: 7zip
+  version: "26.06"
+  origversion: 26.06-r0
+  status: outdated
+  summary: File archiver with a high compression ratio
+  maintainers:
+    - achill@achill.org
+  licenses:
+    - LGPL-2.0-only
+- repo: alpine_edge
+  subrepo: main
+  srcname: 7zip
+  binname: 7zip-doc
+  visiblename: 7zip-doc
+  version: "26.06"
+  origversion: 26.06-r0
+  status: outdated
+  summary: File archiver with a high compression ratio (documentation)
+  maintainers:
+    - achill@achill.org
+  licenses:
+    - LGPL-2.0-only
+- repo: aosc
+  srcname: app-utils/7-zip
+  binname: 7-zip
+  visiblename: 7-zip
+  version: "26.06"
+  origversion: null
+  status: outdated
+  summary: Archive manager with support for multiple formats
+  maintainers:
+    - fallback-mnt-aosc@repology
+  categories:
+    - utils
+- repo: arch
+  subrepo: extra
+  srcname: 7zip
+  binname: 7zip
+  visiblename: 7zip
+  version: "26.06"
+  origversion: 26.06-1
+  status: outdated
+  summary: File archiver for extremely high compression
+  licenses:
+    - LGPL-2.1-or-later AND LicenseRef-UnRAR AND BSD-3-Clause AND BSD-2-Clause
+- repo: aur
+  srcname: 7zip-natspec
+  binname: 7zip-natspec
+  visiblename: 7zip-natspec
+  version: "26.06"
+  origversion: 26.06-1
+  status: outdated
+  summary: File archiver for extremely high compression, using libnatspec patch
+  maintainers:
+    - buzztaiki@aur
+  licenses:
+    - LGPL-2.1-or-later AND LicenseRef-UnRAR AND BSD-3-Clause AND BSD-2-Clause
+- repo: artix
+  subrepo: world
+  srcname: 7zip
+  binname: 7zip
+  visiblename: 7zip
+  version: "26.06"
+  origversion: 26.06-1
+  status: outdated
+  summary: File archiver for extremely high compression
+  licenses:
+    - LGPL-2.1-or-later AND LicenseRef-UnRAR AND BSD-3-Clause AND BSD-2-Clause
+- repo: baulk
+  srcname: 7z
+  binname: 7z
+  visiblename: 7z
+  version: "26.06"
+  origversion: null
+  status: outdated
+  summary: 7-Zip is a file archiver with a high compression ratio
+- repo: chimera
+  subrepo: main
+  srcname: 7zip
+  binname: 7zip
+  visiblename: 7zip
+  version: "26.06"
+  origversion: 26.06-r0
+  status: outdated
+  summary: File archiver with a high compression ratio
+  licenses:
+    - LGPL-2.0-only AND BSD-3-Clause AND custom:unrar
+- repo: chimera
+  subrepo: main
+  srcname: 7zip
+  binname: 7zip-doc
+  visiblename: 7zip-doc
+  version: "26.06"
+  origversion: 26.06-r0
+  status: outdated
+  summary: File archiver with a high compression ratio (documentation)
+  licenses:
+    - LGPL-2.0-only AND BSD-3-Clause AND custom:unrar
+- repo: chocolatey
+  binname: 7zip
+  visiblename: 7-Zip
+  version: 26.6.0
+  origversion: null
+  status: outdated
+  summary: 7-Zip is a file archiver with a high compression ratio.
+- repo: chocolatey
+  binname: 7zip.install
+  visiblename: 7-Zip (Install)
+  version: 26.6.0
+  origversion: null
+  status: outdated
+  summary: 7-Zip is a file archiver with a high compression ratio.
+- repo: chocolatey
+  binname: 7zip.portable
+  visiblename: 7-Zip (Portable, CommandLine)
+  version: 26.6.0
+  origversion: null
+  status: outdated
+  summary: 7-Zip is a file archiver with a high compression ratio.
+- repo: conancenter
+  srcname: 7zip
+  visiblename: 7zip
+  version: "26.06"
+  origversion: null
+  status: outdated
+- repo: debian_14
+  subrepo: forky/non-free
+  srcname: 7zip-rar
+  binnames:
+    - 7zip-rar
+  visiblename: 7zip-rar
+  version: "26.06"
+  origversion: 26.06-1
+  status: outdated
+  maintainers:
+    - yokota.hgml@gmail.com
+  categories:
+    - non-free/misc
+- repo: debian_14
+  subrepo: forky/main
+  srcname: 7zip
+  binnames:
+    - 7zip
+    - 7zip-standalone
+  visiblename: 7zip
+  version: "26.06"
+  origversion: 26.06+dfsg-1
+  status: outdated
+  maintainers:
+    - yokota.hgml@gmail.com
+    - daissi@debian.org
+  categories:
+    - misc
+- repo: debian_unstable
+  subrepo: sid/non-free
+  srcname: 7zip-rar
+  binnames:
+    - 7zip-rar
+  visiblename: 7zip-rar
+  version: "26.06"
+  origversion: 26.06-1
+  status: legacy
+  maintainers:
+    - yokota.hgml@gmail.com
+  categories:
+    - non-free/misc
+- repo: debian_unstable
+  subrepo: sid/non-free
+  srcname: 7zip-rar
+  binnames:
+    - 7zip-rar
+  visiblename: 7zip-rar
+  version: "26.07"
+  origversion: 26.07-1
+  status: newest
+  maintainers:
+    - yokota.hgml@gmail.com
+  categories:
+    - non-free/misc
+- repo: debian_unstable
+  subrepo: sid/main
+  srcname: 7zip
+  binnames:
+    - 7zip
+    - 7zip-standalone
+  visiblename: 7zip
+  version: "26.06"
+  origversion: 26.06+dfsg-1
+  status: legacy
+  maintainers:
+    - yokota.hgml@gmail.com
+    - daissi@debian.org
+  categories:
+    - misc
+- repo: debian_unstable
+  subrepo: sid/main
+  srcname: 7zip
+  binnames:
+    - 7zip
+    - 7zip-standalone
+  visiblename: 7zip
+  version: "26.07"
+  origversion: 26.07+dfsg-1
+  status: newest
+  maintainers:
+    - yokota.hgml@gmail.com
+    - daissi@debian.org
+  categories:
+    - misc
+- repo: devuan_unstable
+  subrepo: unstable/main
+  srcname: 7zip
+  binnames:
+    - 7zip
+    - 7zip-standalone
+  visiblename: 7zip
+  version: "26.07"
+  origversion: 26.07+dfsg-1
+  status: newest
+  maintainers:
+    - yokota.hgml@gmail.com
+    - daissi@debian.org
+  categories:
+    - misc
+- repo: devuan_unstable
+  subrepo: unstable/non-free
+  srcname: 7zip-rar
+  binnames:
+    - 7zip-rar
+  visiblename: 7zip-rar
+  version: "26.07"
+  origversion: 26.07-1
+  status: newest
+  maintainers:
+    - yokota.hgml@gmail.com
+  categories:
+    - non-free/misc
+- repo: epel_9
+  srcname: 7zip
+  binnames:
+    - 7zip
+    - 7zip-reduced
+    - 7zip-standalone
+    - 7zip-standalone-all
+    - 7zip-debuginfo
+    - 7zip-debugsource
+  visiblename: 7zip
+  version: "26.07"
+  origversion: 26.07-1.el9
+  status: newest
+  summary: A file archiver
+  licenses:
+    - LGPL-2.1-or-later AND BSD-3-Clause AND BSD-2-Clause AND LicenseRef-Fedora-Public-Domain
+  categories:
+    - Unspecified
+- repo: epel_10
+  srcname: 7zip
+  binnames:
+    - 7zip
+    - 7zip-reduced
+    - 7zip-standalone
+    - 7zip-standalone-all
+    - 7zip-debuginfo
+    - 7zip-debugsource
+  visiblename: 7zip
+  version: "26.06"
+  origversion: 26.06-1.el10_3
+  status: outdated
+  summary: A file archiver
+  licenses:
+    - LGPL-2.1-or-later AND BSD-3-Clause AND BSD-2-Clause AND LicenseRef-Fedora-Public-Domain
+  categories:
+    - Unspecified
+- repo: exherbo
+  subrepo: arbor
+  srcname: app-arch/7zip
+  visiblename: app-arch/7zip
+  version: "26.07"
+  origversion: null
+  status: newest
+  summary: 7-Zip file archiver with a high compression ratio
+  maintainers:
+    - fallback-mnt-exherbo@repology
+  categories:
+    - app-arch
+- repo: fedora_43
+  subrepo: updates
+  srcname: 7zip
+  binnames:
+    - 7zip
+    - 7zip-reduced
+    - 7zip-standalone
+    - 7zip-standalone-all
+  visiblename: 7zip
+  version: "26.06"
+  origversion: 26.06-1.fc43
+  status: outdated
+  summary: A file archiver
+  licenses:
+    - LGPL-2.1-or-later AND BSD-3-Clause AND BSD-2-Clause AND LicenseRef-Fedora-Public-Domain
+  categories:
+    - Unspecified
 - repo: fedora_44
   subrepo: updates
   srcname: 7zip
@@ -9,7 +352,7 @@
   visiblename: 7zip
   version: "26.06"
   origversion: 26.06-1.fc44
-  status: newest
+  status: outdated
   summary: A file archiver
   licenses:
     - LGPL-2.1-or-later AND BSD-3-Clause AND BSD-2-Clause AND LicenseRef-Fedora-Public-Domain
@@ -26,7 +369,7 @@
   visiblename: 7zip
   version: "26.06"
   origversion: 26.06-1.fc45
-  status: newest
+  status: outdated
   summary: A file archiver
   licenses:
     - LGPL-2.1-or-later AND BSD-3-Clause AND BSD-2-Clause AND LicenseRef-Fedora-Public-Domain
@@ -43,7 +386,7 @@
   visiblename: 7zip
   version: "26.06"
   origversion: 26.06-1.fc46
-  status: newest
+  status: outdated
   summary: A file archiver
   licenses:
     - LGPL-2.1-or-later AND BSD-3-Clause AND BSD-2-Clause AND LicenseRef-Fedora-Public-Domain
@@ -55,7 +398,7 @@
   visiblename: archivers/7-zip
   version: "26.06"
   origversion: "26.06_1"
-  status: newest
+  status: outdated
   summary: Console version of the 7-Zip file archiver
   maintainers:
     - makc@freebsd.org
@@ -64,9 +407,24 @@
 - repo: gentoo
   srcname: app-arch/7zip
   visiblename: app-arch/7zip
-  version: "26.06"
+  version: "26.07"
   origversion: null
   status: newest
+  summary: Free file archiver for extremely high compression
+  maintainers:
+    - nrk@disroot.org
+    - arthurzam@gentoo.org
+    - sam@gentoo.org
+  licenses:
+    - LGPL-2 BSD rar? ( unRAR )
+  categories:
+    - app-arch
+- repo: gentoo
+  srcname: app-arch/7zip
+  visiblename: app-arch/7zip
+  version: "26.06"
+  origversion: null
+  status: legacy
   summary: Free file archiver for extremely high compression
   maintainers:
     - nrk@disroot.org
@@ -79,7 +437,7 @@
 - repo: homebrew
   srcname: sevenzip
   visiblename: sevenzip
-  version: "26.06"
+  version: "26.07"
   origversion: null
   status: newest
   summary: 7-Zip is a file archiver with a high compression ratio
@@ -99,7 +457,7 @@
   visiblename: 7zip
   version: "26.06"
   origversion: 26.06+dfsg-1
-  status: newest
+  status: outdated
   maintainers:
     - yokota.hgml@gmail.com
     - daissi@debian.org
@@ -113,7 +471,7 @@
   visiblename: 7zip-rar
   version: "26.06"
   origversion: 26.06-1
-  status: newest
+  status: outdated
   maintainers:
     - yokota.hgml@gmail.com
   categories:
@@ -122,6 +480,21 @@
   srcname: app-arch/7zip
   visiblename: app-arch/7zip
   version: "26.06"
+  origversion: null
+  status: legacy
+  summary: Free file archiver for extremely high compression
+  maintainers:
+    - nrk@disroot.org
+    - arthurzam@gentoo.org
+    - sam@gentoo.org
+  licenses:
+    - LGPL-2 BSD rar? ( unRAR )
+  categories:
+    - app-arch
+- repo: liguros_develop
+  srcname: app-arch/7zip
+  visiblename: app-arch/7zip
+  version: "26.07"
   origversion: null
   status: newest
   summary: Free file archiver for extremely high compression
@@ -139,7 +512,7 @@
   visiblename: 7zip
   version: "26.06"
   origversion: null
-  status: newest
+  status: outdated
   summary: 7zip is a file archiver with a high compression ratio.
   maintainers:
     - srirangav@github
@@ -158,7 +531,7 @@
   visiblename: 7zip
   version: "26.06"
   origversion: 26.06-1.mga11
-  status: newest
+  status: outdated
   summary: A file archiver
   licenses:
     - LGPL-2.1-or-later AND BSD-3-Clause AND BSD-2-Clause AND LicenseRef-Fedora-Public-Domain
@@ -171,7 +544,7 @@
   visiblename: 7zip
   version: "26.06"
   origversion: 26.06-1
-  status: newest
+  status: outdated
   summary: File archiver for extremely high compression
   licenses:
     - LGPL-2.1-or-later AND LicenseRef-UnRAR AND BSD-3-Clause AND BSD-2-Clause
@@ -182,7 +555,7 @@
   visiblename: 7zip
   version: "26.06"
   origversion: 26.06-1
-  status: newest
+  status: outdated
   summary: File archiver for extremely high compression
   licenses:
     - LGPL-2.1-or-later AND LicenseRef-UnRAR AND BSD-3-Clause AND BSD-2-Clause
@@ -193,7 +566,7 @@
   visiblename: 7zip
   version: "26.06"
   origversion: 26.06-1
-  status: newest
+  status: outdated
   summary: File archiver for extremely high compression
   licenses:
     - LGPL-2.1-or-later AND LicenseRef-UnRAR AND BSD-3-Clause AND BSD-2-Clause
@@ -203,7 +576,7 @@
   visiblename: mingw-w64-clang-x86_64-7zip
   version: "26.06"
   origversion: 26.06-1
-  status: newest
+  status: outdated
   summary: A file archiver with a high compression ratio (mingw-w64)
   licenses:
     - spdx:LGPL-2.1-or-later AND BSD-3-Clause
@@ -213,7 +586,7 @@
   visiblename: mingw-w64-clang-aarch64-7zip
   version: "26.06"
   origversion: 26.06-1
-  status: newest
+  status: outdated
   summary: A file archiver with a high compression ratio (mingw-w64)
   licenses:
     - spdx:LGPL-2.1-or-later AND BSD-3-Clause
@@ -224,7 +597,7 @@
   visiblename: 7zip
   version: "26.06"
   origversion: 26.06-1
-  status: newest
+  status: outdated
   summary: File archiver with a high compression ratio
   licenses:
     - spdx:LGPL-2.1-or-later AND LicenseRef-unRAR AND BSD-3-Clause AND BSD-2-Clause
@@ -236,7 +609,7 @@
   visiblename: mingw-w64-ucrt-x86_64-7zip
   version: "26.06"
   origversion: 26.06-1
-  status: newest
+  status: outdated
   summary: A file archiver with a high compression ratio (mingw-w64)
   licenses:
     - spdx:LGPL-2.1-or-later AND BSD-3-Clause
@@ -245,7 +618,7 @@
   visiblename: 7zz
   version: "26.06"
   origversion: null
-  status: newest
+  status: outdated
   summary: Command line version of the 7-Zip archiver utility
   maintainers:
     - anna328p@gmail.com
@@ -259,7 +632,7 @@
   visiblename: 7zz
   version: "26.06"
   origversion: null
-  status: newest
+  status: outdated
   summary: Command line version of the 7-Zip archiver utility
   maintainers:
     - anna328p@gmail.com
@@ -275,7 +648,7 @@
   visiblename: 7-ZIP
   version: "26.6"
   origversion: null
-  status: newest
+  status: outdated
   licenses:
     - 7-zip license
   categories:
@@ -286,7 +659,7 @@
   visiblename: 7-ZIP A
   version: "26.6"
   origversion: null
-  status: newest
+  status: outdated
   licenses:
     - 7-zip license
   categories:
@@ -297,7 +670,7 @@
   visiblename: 7-ZIP 64 bit
   version: "26.6"
   origversion: null
-  status: newest
+  status: outdated
   licenses:
     - 7-zip license
   categories:
@@ -308,7 +681,7 @@
   visiblename: archivers/7zip
   version: "26.06"
   origversion: null
-  status: newest
+  status: outdated
   summary: file archiver with a high compression ratio
   maintainers:
     - gkoehler@openbsd.org
@@ -320,7 +693,7 @@
   visiblename: archivers/7zip
   version: "26.06"
   origversion: null
-  status: newest
+  status: outdated
   summary: file archiver with a high compression ratio
   maintainers:
     - gkoehler@openbsd.org
@@ -332,7 +705,7 @@
   visiblename: archivers/7zip
   version: "26.06"
   origversion: null
-  status: newest
+  status: outdated
   summary: RAR decompression for 7-Zip
   maintainers:
     - gkoehler@openbsd.org
@@ -345,10 +718,36 @@
   visiblename: 7zip
   version: "26.06"
   origversion: null
+  status: legacy
+  summary: File archiver for extremely high compression
+  categories:
+    - Applications/System Utilities
+- repo: openindiana
+  subrepo: hipster
+  srcname: 7zip
+  binname: compress/7zip
+  visiblename: 7zip
+  version: "26.07"
+  origversion: null
   status: newest
   summary: File archiver for extremely high compression
   categories:
     - Applications/System Utilities
+- repo: raspbian_testing
+  subrepo: main
+  srcname: 7zip
+  binnames:
+    - 7zip
+    - 7zip-standalone
+  visiblename: 7zip
+  version: "26.06"
+  origversion: 26.06+dfsg-1
+  status: outdated
+  maintainers:
+    - yokota.hgml@gmail.com
+    - daissi@debian.org
+  categories:
+    - misc
 - repo: openmandriva_rolling
   subrepo: main/release
   srcname: 7zip
@@ -357,7 +756,7 @@
   visiblename: 7zip
   version: "26.06"
   origversion: 26.06-1
-  status: newest
+  status: outdated
   summary: File Archiver
   maintainers:
     - bero@lindev.ch
@@ -371,8 +770,8 @@
   binnames:
     - 7zip
   visiblename: 7zip
-  version: "26.06"
-  origversion: 26.06-1
+  version: "26.07"
+  origversion: 26.07-1
   status: newest
   summary: File Archiver
   maintainers:
@@ -385,7 +784,7 @@
   subrepo: main
   srcname: util/archive/7zip
   visiblename: 7zip
-  version: "26.06"
+  version: "26.07"
   origversion: null
   status: newest
   summary: File archiver with a high compression ratio
@@ -401,7 +800,7 @@
   srcname: archivers/7-zip
   binname: 7-zip
   visiblename: archivers/7-zip
-  version: "26.06"
+  version: "26.07"
   origversion: null
   status: newest
   summary: Latest command-line tool for .7z and some archive formats
@@ -409,11 +808,24 @@
     - ryoon@netbsd.org
   categories:
     - archivers
+- repo: raspbian_testing
+  subrepo: non-free
+  srcname: 7zip-rar
+  binnames:
+    - 7zip-rar
+  visiblename: 7zip-rar
+  version: "26.06"
+  origversion: 26.06-1
+  status: outdated
+  maintainers:
+    - yokota.hgml@gmail.com
+  categories:
+    - non-free/misc
 - repo: scoop
   subrepo: main
   binname: 7zip
   visiblename: 7zip
-  version: "26.06"
+  version: "26.07"
   origversion: null
   status: newest
   licenses:
@@ -422,7 +834,7 @@
   subrepo: versions
   binname: 7zip-beta
   visiblename: 7zip-beta
-  version: "26.06"
+  version: "26.07"
   origversion: null
   status: newest
   licenses:
@@ -432,7 +844,7 @@
   visiblename: 7z
   version: "26.06"
   origversion: null
-  status: newest
+  status: outdated
   summary: 7-Zip is a file archiver with a high compression ratio.
   maintainers:
     - uglyside@yandex.ru
@@ -443,7 +855,7 @@
   visiblename: system/7zip
   version: "26.06"
   origversion: null
-  status: newest
+  status: outdated
   maintainers:
     - zhu.qunying@gmail.com
   categories:
@@ -454,7 +866,7 @@
   visiblename: 7zip
   version: "26.06"
   origversion: null
-  status: newest
+  status: outdated
   summary: Standalone version of 7-Zip console that supports all formats
   maintainers:
     - madanadam@slitaz.org
@@ -469,7 +881,7 @@
   visiblename: 7zip
   version: "26.06"
   origversion: null
-  status: newest
+  status: outdated
   summary: Standalone version of 7-Zip console that supports all formats
   maintainers:
     - madanadam@slitaz.org
@@ -482,7 +894,7 @@
   srcname: 7zip
   binname: 7zip
   visiblename: 7zip
-  version: "26.06"
+  version: "26.07"
   origversion: null
   status: newest
   summary: 7-Zip is a file archiver with a high compression ratio
@@ -497,7 +909,7 @@
   srcname: 7zip
   binname: 7zip-dbginfo
   visiblename: 7zip-dbginfo
-  version: "26.06"
+  version: "26.07"
   origversion: null
   status: newest
   summary: Debug symbols for 7zip
@@ -512,8 +924,8 @@
   subrepo: extra
   srcname: 7zip
   visiblename: 7zip
-  version: "26.06"
-  origversion: 26.06-1
+  version: "26.07"
+  origversion: 26.07-1
   status: newest
   summary: Command-line file archiver with high compression ratio
   maintainers:
@@ -522,7 +934,7 @@
   srcname: 7zip
   binname: 7zip
   visiblename: 7zip
-  version: "26.06"
+  version: "26.07"
   origversion: null
   status: newest
   summary: 7-Zip file archiver with a high compression ratio
@@ -534,8 +946,8 @@
   binnames:
     - 7zip-rar
   visiblename: 7zip-rar
-  version: "26.06"
-  origversion: 26.06-1
+  version: "26.07"
+  origversion: 26.07-1
   status: newest
   maintainers:
     - yokota.hgml@gmail.com
@@ -550,16 +962,43 @@
   visiblename: 7zip
   version: "26.06"
   origversion: 26.06+dfsg-1
+  status: outdated
+  maintainers:
+    - yokota.hgml@gmail.com
+    - daissi@debian.org
+  categories:
+    - universe/misc
+- repo: ubuntu_27_04_proposed
+  subrepo: tenacious-proposed/universe
+  srcname: 7zip
+  binnames:
+    - 7zip
+    - 7zip-standalone
+  visiblename: 7zip
+  version: "26.07"
+  origversion: 26.07+dfsg-1
   status: newest
   maintainers:
     - yokota.hgml@gmail.com
     - daissi@debian.org
   categories:
     - universe/misc
+- repo: vaur
+  srcname: 7zip-natspec
+  binname: 7zip-natspec
+  visiblename: 7zip-natspec
+  version: "26.06"
+  origversion: 26.06-1
+  status: outdated
+  summary: File archiver for extremely high compression, using libnatspec patch
+  maintainers:
+    - buzztaiki@aur
+  licenses:
+    - LGPL-2.1-or-later AND LicenseRef-UnRAR AND BSD-3-Clause AND BSD-2-Clause
 - repo: vcpkg
   srcname: 7zip
   visiblename: 7zip
-  version: "26.6"
+  version: "26.7"
   origversion: null
   status: newest
   summary: Library for archiving file with a high compression ratio.
@@ -570,7 +1009,7 @@
   visiblename: 7zip
   version: "26.06"
   origversion: "26.06_1"
-  status: newest
+  status: outdated
   summary: File archiver with a high compression ratio
   maintainers:
     - io@r-ricci.it
@@ -584,7 +1023,7 @@
   visiblename: p7zip
   version: "26.06"
   origversion: "26.06_1"
-  status: newest
+  status: outdated
   summary: Command-line version of the 7zip compressed file archive (transitional dummy package)
   maintainers:
     - io@r-ricci.it
@@ -598,7 +1037,7 @@
   visiblename: 7zip-unrar
   version: "26.06"
   origversion: "26.06_1"
-  status: newest
+  status: outdated
   summary: File archiver with a high compression ratio - RAR support
   maintainers:
     - io@r-ricci.it
@@ -613,7 +1052,7 @@
   visiblename: p7zip-unrar
   version: "26.06"
   origversion: "26.06_1"
-  status: newest
+  status: outdated
   summary: Command-line version of the 7zip compressed file archive - RAR support (transitional dummy package)
   maintainers:
     - io@r-ricci.it
@@ -624,348 +1063,17 @@
   subrepo: extra
   srcname: 7zip
   visiblename: 7zip
-  version: "26.06"
-  origversion: 26.06-1
+  version: "26.07"
+  origversion: 26.07-1
   status: newest
   summary: File archiver for extremely high compression
   maintainers:
     - wonkru-dev@proton.me
-- repo: raspbian_testing
-  subrepo: non-free
-  srcname: 7zip-rar
-  binnames:
-    - 7zip-rar
-  visiblename: 7zip-rar
-  version: "26.06"
-  origversion: 26.06-1
-  status: newest
-  maintainers:
-    - yokota.hgml@gmail.com
-  categories:
-    - non-free/misc
-- repo: raspbian_testing
-  subrepo: main
-  srcname: 7zip
-  binnames:
-    - 7zip
-    - 7zip-standalone
-  visiblename: 7zip
-  version: "26.06"
-  origversion: 26.06+dfsg-1
-  status: newest
-  maintainers:
-    - yokota.hgml@gmail.com
-    - daissi@debian.org
-  categories:
-    - misc
-- repo: aixtoolbox
-  srcname: 7zip
-  visiblename: 7zip
-  version: "26.06"
-  origversion: 26.06-1
-  status: newest
-  summary: A file archiver
-  licenses:
-    - LGPL-2.1-or-later AND BSD-3-Clause AND BSD-2-Clause AND LicenseRef-Fedora-Public-Domain
-  categories:
-    - Unspecified
-- repo: alpine_3_25
-  subrepo: main
-  srcname: 7zip
-  binname: 7zip
-  visiblename: 7zip
-  version: "26.06"
-  origversion: 26.06-r0
-  status: newest
-  summary: File archiver with a high compression ratio
-  maintainers:
-    - achill@achill.org
-  licenses:
-    - LGPL-2.0-only
-- repo: alpine_3_25
-  subrepo: main
-  srcname: 7zip
-  binname: 7zip-doc
-  visiblename: 7zip-doc
-  version: "26.06"
-  origversion: 26.06-r0
-  status: newest
-  summary: File archiver with a high compression ratio (documentation)
-  maintainers:
-    - achill@achill.org
-  licenses:
-    - LGPL-2.0-only
-- repo: alpine_edge
-  subrepo: main
-  srcname: 7zip
-  binname: 7zip
-  visiblename: 7zip
-  version: "26.06"
-  origversion: 26.06-r0
-  status: newest
-  summary: File archiver with a high compression ratio
-  maintainers:
-    - achill@achill.org
-  licenses:
-    - LGPL-2.0-only
-- repo: alpine_edge
-  subrepo: main
-  srcname: 7zip
-  binname: 7zip-doc
-  visiblename: 7zip-doc
-  version: "26.06"
-  origversion: 26.06-r0
-  status: newest
-  summary: File archiver with a high compression ratio (documentation)
-  maintainers:
-    - achill@achill.org
-  licenses:
-    - LGPL-2.0-only
-- repo: aosc
-  srcname: app-utils/7-zip
-  binname: 7-zip
-  visiblename: 7-zip
-  version: "26.06"
-  origversion: null
-  status: newest
-  summary: Archive manager with support for multiple formats
-  maintainers:
-    - fallback-mnt-aosc@repology
-  categories:
-    - utils
-- repo: arch
-  subrepo: extra
-  srcname: 7zip
-  binname: 7zip
-  visiblename: 7zip
-  version: "26.06"
-  origversion: 26.06-1
-  status: newest
-  summary: File archiver for extremely high compression
-  licenses:
-    - LGPL-2.1-or-later AND LicenseRef-UnRAR AND BSD-3-Clause AND BSD-2-Clause
-- repo: artix
-  subrepo: world
-  srcname: 7zip
-  binname: 7zip
-  visiblename: 7zip
-  version: "26.06"
-  origversion: 26.06-1
-  status: newest
-  summary: File archiver for extremely high compression
-  licenses:
-    - LGPL-2.1-or-later AND LicenseRef-UnRAR AND BSD-3-Clause AND BSD-2-Clause
-- repo: baulk
-  srcname: 7z
-  binname: 7z
-  visiblename: 7z
-  version: "26.06"
-  origversion: null
-  status: newest
-  summary: 7-Zip is a file archiver with a high compression ratio
-- repo: chimera
-  subrepo: main
-  srcname: 7zip
-  binname: 7zip
-  visiblename: 7zip
-  version: "26.06"
-  origversion: 26.06-r0
-  status: newest
-  summary: File archiver with a high compression ratio
-  licenses:
-    - LGPL-2.0-only AND BSD-3-Clause AND custom:unrar
-- repo: chimera
-  subrepo: main
-  srcname: 7zip
-  binname: 7zip-doc
-  visiblename: 7zip-doc
-  version: "26.06"
-  origversion: 26.06-r0
-  status: newest
-  summary: File archiver with a high compression ratio (documentation)
-  licenses:
-    - LGPL-2.0-only AND BSD-3-Clause AND custom:unrar
-- repo: chocolatey
-  binname: 7zip
-  visiblename: 7-Zip
-  version: 26.6.0
-  origversion: null
-  status: newest
-  summary: 7-Zip is a file archiver with a high compression ratio.
-- repo: chocolatey
-  binname: 7zip.install
-  visiblename: 7-Zip (Install)
-  version: 26.6.0
-  origversion: null
-  status: newest
-  summary: 7-Zip is a file archiver with a high compression ratio.
-- repo: chocolatey
-  binname: 7zip.portable
-  visiblename: 7-Zip (Portable, CommandLine)
-  version: 26.6.0
-  origversion: null
-  status: newest
-  summary: 7-Zip is a file archiver with a high compression ratio.
-- repo: conancenter
-  srcname: 7zip
-  visiblename: 7zip
-  version: "26.06"
-  origversion: null
-  status: newest
-- repo: debian_14
-  subrepo: forky/non-free
-  srcname: 7zip-rar
-  binnames:
-    - 7zip-rar
-  visiblename: 7zip-rar
-  version: "26.06"
-  origversion: 26.06-1
-  status: newest
-  maintainers:
-    - yokota.hgml@gmail.com
-  categories:
-    - non-free/misc
-- repo: debian_14
-  subrepo: forky/main
-  srcname: 7zip
-  binnames:
-    - 7zip
-    - 7zip-standalone
-  visiblename: 7zip
-  version: "26.06"
-  origversion: 26.06+dfsg-1
-  status: newest
-  maintainers:
-    - yokota.hgml@gmail.com
-    - daissi@debian.org
-  categories:
-    - misc
-- repo: debian_unstable
-  subrepo: sid/main
-  srcname: 7zip
-  binnames:
-    - 7zip
-    - 7zip-standalone
-  visiblename: 7zip
-  version: "26.06"
-  origversion: 26.06+dfsg-1
-  status: newest
-  maintainers:
-    - yokota.hgml@gmail.com
-    - daissi@debian.org
-  categories:
-    - misc
-- repo: debian_unstable
-  subrepo: sid/non-free
-  srcname: 7zip-rar
-  binnames:
-    - 7zip-rar
-  visiblename: 7zip-rar
-  version: "26.06"
-  origversion: 26.06-1
-  status: newest
-  maintainers:
-    - yokota.hgml@gmail.com
-  categories:
-    - non-free/misc
-- repo: devuan_unstable
-  subrepo: unstable/main
-  srcname: 7zip
-  binnames:
-    - 7zip
-    - 7zip-standalone
-  visiblename: 7zip
-  version: "26.06"
-  origversion: 26.06+dfsg-1
-  status: newest
-  maintainers:
-    - yokota.hgml@gmail.com
-    - daissi@debian.org
-  categories:
-    - misc
-- repo: devuan_unstable
-  subrepo: unstable/non-free
-  srcname: 7zip-rar
-  binnames:
-    - 7zip-rar
-  visiblename: 7zip-rar
-  version: "26.06"
-  origversion: 26.06-1
-  status: newest
-  maintainers:
-    - yokota.hgml@gmail.com
-  categories:
-    - non-free/misc
-- repo: epel_9
-  srcname: 7zip
-  binnames:
-    - 7zip
-    - 7zip-reduced
-    - 7zip-standalone
-    - 7zip-standalone-all
-    - 7zip-debuginfo
-    - 7zip-debugsource
-  visiblename: 7zip
-  version: "26.06"
-  origversion: 26.06-1.el9
-  status: newest
-  summary: A file archiver
-  licenses:
-    - LGPL-2.1-or-later AND BSD-3-Clause AND BSD-2-Clause AND LicenseRef-Fedora-Public-Domain
-  categories:
-    - Unspecified
-- repo: epel_10
-  srcname: 7zip
-  binnames:
-    - 7zip
-    - 7zip-reduced
-    - 7zip-standalone
-    - 7zip-standalone-all
-    - 7zip-debuginfo
-    - 7zip-debugsource
-  visiblename: 7zip
-  version: "26.06"
-  origversion: 26.06-1.el10_3
-  status: newest
-  summary: A file archiver
-  licenses:
-    - LGPL-2.1-or-later AND BSD-3-Clause AND BSD-2-Clause AND LicenseRef-Fedora-Public-Domain
-  categories:
-    - Unspecified
-- repo: exherbo
-  subrepo: arbor
-  srcname: app-arch/7zip
-  visiblename: app-arch/7zip
-  version: "26.06"
-  origversion: null
-  status: newest
-  summary: 7-Zip file archiver with a high compression ratio
-  maintainers:
-    - fallback-mnt-exherbo@repology
-  categories:
-    - app-arch
-- repo: fedora_43
-  subrepo: updates
-  srcname: 7zip
-  binnames:
-    - 7zip
-    - 7zip-reduced
-    - 7zip-standalone
-    - 7zip-standalone-all
-  visiblename: 7zip
-  version: "26.06"
-  origversion: 26.06-1.fc43
-  status: newest
-  summary: A file archiver
-  licenses:
-    - LGPL-2.1-or-later AND BSD-3-Clause AND BSD-2-Clause AND LicenseRef-Fedora-Public-Domain
-  categories:
-    - Unspecified
 - repo: npackd_stable
   srcname: org.7-zip.SevenZIP
   binname: org.7-zip.SevenZIP
   visiblename: 7-ZIP
-  version: "23.1"
+  version: "18.6"
   origversion: null
   status: legacy
   licenses:
@@ -973,50 +1081,17 @@
   categories:
     - Tools
   vulnerable: true
-- repo: raspbian_oldstable
-  subrepo: main
-  srcname: 7zip
-  binnames:
-    - 7zip
-  visiblename: 7zip
-  version: 22.01+really26.02
-  origversion: 22.01+really26.02+dfsg-0+deb12u1
-  status: outdated
-  maintainers:
-    - yokota.hgml@gmail.com
-    - daissi@debian.org
+- repo: npackd_stable
+  srcname: org.7-zip.SevenZIPA
+  binname: org.7-zip.SevenZIPA
+  visiblename: 7-ZIP A
+  version: "18.6"
+  origversion: null
+  status: legacy
+  licenses:
+    - 7-zip license
   categories:
-    - misc
-  vulnerable: true
-- repo: raspbian_stable
-  subrepo: non-free
-  srcname: 7zip-rar
-  binnames:
-    - 7zip-rar
-  visiblename: 7zip-rar
-  version: "25.00"
-  origversion: 25.00+ds-1+deb13u1
-  status: outdated
-  maintainers:
-    - yokota.hgml@gmail.com
-  categories:
-    - non-free/misc
-  vulnerable: true
-- repo: raspbian_stable
-  subrepo: main
-  srcname: 7zip
-  binnames:
-    - 7zip
-    - 7zip-standalone
-  visiblename: 7zip
-  version: "25.01"
-  origversion: 25.01+dfsg-1~deb13u2
-  status: outdated
-  maintainers:
-    - yokota.hgml@gmail.com
-    - daissi@debian.org
-  categories:
-    - misc
+    - Tools
   vulnerable: true
 - repo: npackd_stable
   srcname: org.7-zip.SevenZIP
@@ -1035,1049 +1110,6 @@
   binname: org.7-zip.SevenZIP
   visiblename: 7-ZIP
   version: "21.6"
-  origversion: null
-  status: legacy
-  licenses:
-    - 7-zip license
-  categories:
-    - Tools
-  vulnerable: true
-- repo: alpine_3_18
-  subrepo: main
-  srcname: 7zip
-  binname: 7zip
-  visiblename: 7zip
-  version: "22.01"
-  origversion: 22.01-r5
-  status: outdated
-  summary: File archiver with a high compression ratio
-  maintainers:
-    - alex_y_xu@yahoo.ca
-  licenses:
-    - LGPL-2.0-only
-  vulnerable: true
-- repo: alpine_3_18
-  subrepo: main
-  srcname: 7zip
-  binname: 7zip-doc
-  visiblename: 7zip-doc
-  version: "22.01"
-  origversion: 22.01-r5
-  status: outdated
-  summary: File archiver with a high compression ratio (documentation)
-  maintainers:
-    - alex_y_xu@yahoo.ca
-  licenses:
-    - LGPL-2.0-only
-  vulnerable: true
-- repo: alpine_3_19
-  subrepo: main
-  srcname: 7zip
-  binname: 7zip
-  visiblename: 7zip
-  version: "23.01"
-  origversion: 23.01-r0
-  status: outdated
-  summary: File archiver with a high compression ratio
-  maintainers:
-    - alex_y_xu@yahoo.ca
-  licenses:
-    - LGPL-2.0-only
-  vulnerable: true
-- repo: alpine_3_19
-  subrepo: main
-  srcname: 7zip
-  binname: 7zip-doc
-  visiblename: 7zip-doc
-  version: "23.01"
-  origversion: 23.01-r0
-  status: outdated
-  summary: File archiver with a high compression ratio (documentation)
-  maintainers:
-    - alex_y_xu@yahoo.ca
-  licenses:
-    - LGPL-2.0-only
-  vulnerable: true
-- repo: mx_25_testing
-  srcname: 7zip
-  binnames:
-    - 7zip
-    - 7zip-standalone
-  visiblename: 7zip
-  version: "26.01"
-  origversion: 26.01+dfsg-2~mx25+1
-  status: outdated
-  maintainers:
-    - stevep@mxlinux.org
-    - daissi@debian.org
-  categories:
-    - utils
-  vulnerable: true
-- repo: alpine_3_20
-  subrepo: main
-  srcname: 7zip
-  binname: 7zip
-  visiblename: 7zip
-  version: "23.01"
-  origversion: 23.01-r0
-  status: outdated
-  summary: File archiver with a high compression ratio
-  maintainers:
-    - alex_y_xu@yahoo.ca
-  licenses:
-    - LGPL-2.0-only
-  vulnerable: true
-- repo: alpine_3_20
-  subrepo: main
-  srcname: 7zip
-  binname: 7zip-doc
-  visiblename: 7zip-doc
-  version: "23.01"
-  origversion: 23.01-r0
-  status: outdated
-  summary: File archiver with a high compression ratio (documentation)
-  maintainers:
-    - alex_y_xu@yahoo.ca
-  licenses:
-    - LGPL-2.0-only
-  vulnerable: true
-- repo: alpine_3_21
-  subrepo: main
-  srcname: 7zip
-  binname: 7zip
-  visiblename: 7zip
-  version: "24.08"
-  origversion: 24.08-r0
-  status: outdated
-  summary: File archiver with a high compression ratio
-  maintainers:
-    - alex_y_xu@yahoo.ca
-  licenses:
-    - LGPL-2.0-only
-  vulnerable: true
-- repo: alpine_3_21
-  subrepo: main
-  srcname: 7zip
-  binname: 7zip-doc
-  visiblename: 7zip-doc
-  version: "24.08"
-  origversion: 24.08-r0
-  status: outdated
-  summary: File archiver with a high compression ratio (documentation)
-  maintainers:
-    - alex_y_xu@yahoo.ca
-  licenses:
-    - LGPL-2.0-only
-  vulnerable: true
-- repo: alpine_3_22
-  subrepo: main
-  srcname: 7zip
-  binname: 7zip
-  visiblename: 7zip
-  version: "24.09"
-  origversion: 24.09-r0
-  status: outdated
-  summary: File archiver with a high compression ratio
-  maintainers:
-    - alex_y_xu@yahoo.ca
-  licenses:
-    - LGPL-2.0-only
-  vulnerable: true
-- repo: alpine_3_22
-  subrepo: main
-  srcname: 7zip
-  binname: 7zip-doc
-  visiblename: 7zip-doc
-  version: "24.09"
-  origversion: 24.09-r0
-  status: outdated
-  summary: File archiver with a high compression ratio (documentation)
-  maintainers:
-    - alex_y_xu@yahoo.ca
-  licenses:
-    - LGPL-2.0-only
-  vulnerable: true
-- repo: alpine_3_23
-  subrepo: main
-  srcname: 7zip
-  binname: 7zip
-  visiblename: 7zip
-  version: "25.01"
-  origversion: 25.01-r0
-  status: outdated
-  summary: File archiver with a high compression ratio
-  maintainers:
-    - alex_y_xu@yahoo.ca
-  licenses:
-    - LGPL-2.0-only
-  vulnerable: true
-- repo: alpine_3_23
-  subrepo: main
-  srcname: 7zip
-  binname: 7zip-doc
-  visiblename: 7zip-doc
-  version: "25.01"
-  origversion: 25.01-r0
-  status: outdated
-  summary: File archiver with a high compression ratio (documentation)
-  maintainers:
-    - alex_y_xu@yahoo.ca
-  licenses:
-    - LGPL-2.0-only
-  vulnerable: true
-- repo: alpine_3_24
-  subrepo: main
-  srcname: 7zip
-  binname: 7zip
-  visiblename: 7zip
-  version: "26.01"
-  origversion: 26.01-r0
-  status: outdated
-  summary: File archiver with a high compression ratio
-  maintainers:
-    - fallback-mnt-alpine@repology
-  licenses:
-    - LGPL-2.0-only
-  vulnerable: true
-- repo: alpine_3_24
-  subrepo: main
-  srcname: 7zip
-  binname: 7zip-doc
-  visiblename: 7zip-doc
-  version: "26.01"
-  origversion: 26.01-r0
-  status: outdated
-  summary: File archiver with a high compression ratio (documentation)
-  maintainers:
-    - fallback-mnt-alpine@repology
-  licenses:
-    - LGPL-2.0-only
-  vulnerable: true
-- repo: mx_25_testing
-  srcname: 7zip-rar
-  binnames:
-    - 7zip-rar
-  visiblename: 7zip-rar
-  version: "26.01"
-  origversion: 26.01-2~mx25+1
-  status: outdated
-  maintainers:
-    - stevep@mxlinux.org
-  categories:
-    - non-free/utils
-  vulnerable: true
-- repo: alt_p11
-  srcname: 7-zip
-  binnames:
-    - 7-zip
-    - 7-zip-debuginfo
-  visiblename: 7-zip
-  version: "26.04"
-  origversion: 26.04-alt1
-  status: outdated
-  summary: Official 7-zip for linux, the file archiver with a high compression ratio
-  maintainers:
-    - lav@altlinux.org
-  licenses:
-    - LGPLv2+ with UnRAR-exception
-  categories:
-    - Archiving/Compression
-  vulnerable: true
-- repo: altsisyphus
-  srcname: 7-zip
-  binnames:
-    - 7-zip
-    - 7-zip-debuginfo
-  visiblename: 7-zip
-  version: "26.04"
-  origversion: 26.04-alt1
-  status: outdated
-  summary: Official 7-zip for linux, the file archiver with a high compression ratio
-  maintainers:
-    - lav@altlinux.org
-  licenses:
-    - LGPLv2+ with UnRAR-exception
-  categories:
-    - Archiving/Compression
-  vulnerable: true
-- repo: apertis_v2026
-  subrepo: v2026/development
-  srcname: 7zip
-  binnames:
-    - 7zip
-    - 7zip-standalone
-  visiblename: 7zip
-  version: "25.01"
-  origversion: 25.01+dfsg-1~deb13u2+apertis0
-  status: outdated
-  maintainers:
-    - yokota.hgml@gmail.com
-    - daissi@debian.org
-  vulnerable: true
-- repo: apertis_v2027
-  subrepo: v2027dev1/development
-  srcname: 7zip
-  binnames:
-    - 7zip
-    - 7zip-standalone
-  visiblename: 7zip
-  version: "25.01"
-  origversion: 25.01+dfsg-1~deb13u1+apertis0
-  status: outdated
-  maintainers:
-    - yokota.hgml@gmail.com
-    - daissi@debian.org
-  vulnerable: true
-- repo: aur
-  srcname: 7zip-docs
-  binname: 7zip-docs
-  visiblename: 7zip-docs
-  version: "26.02"
-  origversion: 26.02-1
-  status: outdated
-  summary: HTML documentation for the 7-Zip file archiver
-  maintainers:
-    - tblue@aur
-  licenses:
-    - BSD-3-Clause
-    - LGPL-2.1-or-later
-    - LicenseRef-UnRAR
-  vulnerable: true
-- repo: aur
-  srcname: 7zip-natspec
-  binname: 7zip-natspec
-  visiblename: 7zip-natspec
-  version: "25.01"
-  origversion: 25.01-2
-  status: outdated
-  summary: File archiver for extremely high compression, using libnatspec patch
-  maintainers:
-    - buzztaiki@aur
-  licenses:
-    - BSD-3-Clause
-    - LGPL-2.1-or-later
-    - LicenseRef-UnRAR
-  vulnerable: true
-- repo: chocolatey
-  binname: 7zip.commandline
-  visiblename: '[Deprecated] 7-Zip (Portable, CommandLine)'
-  version: 16.02.0.20170209
-  origversion: null
-  status: outdated
-  summary: 7-Zip is a file archiver with a high compression ratio.
-  vulnerable: true
-- repo: debian_12
-  subrepo: bookworm/main
-  srcname: 7zip
-  binnames:
-    - 7zip
-  visiblename: 7zip
-  version: 22.01+really26.01
-  origversion: 22.01+really26.01+dfsg-0+deb12u1
-  status: legacy
-  maintainers:
-    - yokota.hgml@gmail.com
-    - daissi@debian.org
-  categories:
-    - misc
-  vulnerable: true
-- repo: debian_12
-  subrepo: bookworm-security/main
-  srcname: 7zip
-  binnames:
-    - 7zip
-  visiblename: 7zip
-  version: 22.01+really26.02
-  origversion: 22.01+really26.02+dfsg-0+deb12u1
-  status: outdated
-  maintainers:
-    - yokota.hgml@gmail.com
-    - daissi@debian.org
-  categories:
-    - misc
-  vulnerable: true
-- repo: debian_12_backports
-  subrepo: bookworm-backports/main
-  srcname: 7zip
-  binnames:
-    - 7zip
-    - 7zip-standalone
-  visiblename: 7zip
-  version: "25.01"
-  origversion: 25.01+dfsg-1~deb13u1~bpo12+1
-  status: outdated
-  maintainers:
-    - yokota.hgml@gmail.com
-    - daissi@debian.org
-  categories:
-    - misc
-  vulnerable: true
-- repo: debian_12_backports
-  subrepo: bookworm-backports/non-free
-  srcname: 7zip-rar
-  binnames:
-    - 7zip-rar
-  visiblename: 7zip-rar
-  version: "25.00"
-  origversion: 25.00+ds-1+deb13u1~bpo12+1
-  status: outdated
-  maintainers:
-    - yokota.hgml@gmail.com
-  categories:
-    - non-free/misc
-  vulnerable: true
-- repo: debian_13
-  subrepo: trixie/non-free
-  srcname: 7zip-rar
-  binnames:
-    - 7zip-rar
-  visiblename: 7zip-rar
-  version: "25.00"
-  origversion: 25.00+ds-1+deb13u1
-  status: outdated
-  maintainers:
-    - yokota.hgml@gmail.com
-  categories:
-    - non-free/misc
-  vulnerable: true
-- repo: debian_13
-  subrepo: trixie/main
-  srcname: 7zip
-  binnames:
-    - 7zip
-    - 7zip-standalone
-  visiblename: 7zip
-  version: "25.01"
-  origversion: 25.01+dfsg-1~deb13u2
-  status: outdated
-  maintainers:
-    - yokota.hgml@gmail.com
-    - daissi@debian.org
-  categories:
-    - misc
-  vulnerable: true
-- repo: nix_stable_24_05
-  srcname: _7zz
-  visiblename: 7zz
-  version: "24.08"
-  origversion: null
-  status: outdated
-  summary: Command line archiver utility
-  maintainers:
-    - anna328p@gmail.com
-    - contactmeongithubinstead@proton.me
-    - hello+nixpkgs@j-k.io
-    - peter@hoeg.com
-  licenses:
-    - LGPL-2.0-or-later
-    - BSD-3-Clause
-  vulnerable: true
-- repo: deepin_23
-  subrepo: community
-  srcname: 7zip
-  binnames:
-    - 7zip
-    - 7zip-standalone
-  visiblename: 7zip
-  version: "23.01"
-  origversion: 23.01+dfsg-6
-  status: outdated
-  maintainers:
-    - yokota.hgml@gmail.com
-    - daissi@debian.org
-  categories:
-    - utils
-  vulnerable: true
-- repo: deepin_25
-  subrepo: community
-  srcname: 7zip
-  binnames:
-    - 7zip
-    - 7zip-standalone
-  visiblename: 7zip
-  version: "26.02"
-  origversion: 26.02+dfsg-2deepin2
-  status: outdated
-  maintainers:
-    - yokota.hgml@gmail.com
-    - daissi@debian.org
-  categories:
-    - misc
-  vulnerable: true
-- repo: fedora_43
-  subrepo: release
-  srcname: 7zip
-  binnames:
-    - 7zip
-    - 7zip-reduced
-    - 7zip-standalone
-    - 7zip-standalone-all
-  visiblename: 7zip
-  version: "24.09"
-  origversion: 24.09-6.fc43
-  status: legacy
-  summary: A file archiver
-  licenses:
-    - LGPL-2.1-or-later AND BSD-3-Clause AND BSD-2-Clause AND LicenseRef-Fedora-Public-Domain
-  categories:
-    - Unspecified
-  vulnerable: true
-- repo: fedora_44
-  subrepo: release
-  srcname: 7zip
-  binnames:
-    - 7zip
-    - 7zip-reduced
-    - 7zip-standalone
-    - 7zip-standalone-all
-  visiblename: 7zip
-  version: "25.01"
-  origversion: 25.01-5.fc44
-  status: legacy
-  summary: A file archiver
-  licenses:
-    - LGPL-2.1-or-later AND BSD-3-Clause AND BSD-2-Clause AND LicenseRef-Fedora-Public-Domain
-  categories:
-    - Unspecified
-  vulnerable: true
-- repo: fedora_45
-  subrepo: release
-  srcname: 7zip
-  binnames:
-    - 7zip
-    - 7zip-reduced
-    - 7zip-standalone
-    - 7zip-standalone-all
-  visiblename: 7zip
-  version: "26.03"
-  origversion: 26.03-1.fc45
-  status: legacy
-  summary: A file archiver
-  licenses:
-    - LGPL-2.1-or-later AND BSD-3-Clause AND BSD-2-Clause AND LicenseRef-Fedora-Public-Domain
-  categories:
-    - Unspecified
-  vulnerable: true
-- repo: gnuguix
-  srcname: 7zip
-  binname: 7zip
-  visiblename: 7zip
-  version: "26.04"
-  origversion: null
-  status: outdated
-  summary: 7-zip file archiver
-  vulnerable: true
-- repo: gobolinux
-  srcname: 7Zip
-  visiblename: 7Zip
-  version: 25.00_bin
-  origversion: null
-  status: outdated
-  summary: File archiver with a high compression ratio
-  licenses:
-    - LGPL-2.1-or-later/public domain
-  vulnerable: true
-- repo: liguros_stable
-  srcname: app-arch/7zip
-  visiblename: app-arch/7zip
-  version: "25.01"
-  origversion: null
-  status: outdated
-  summary: Free file archiver for extremely high compression
-  maintainers:
-    - nrk@disroot.org
-    - arthurzam@gentoo.org
-    - sam@gentoo.org
-  licenses:
-    - LGPL-2 BSD rar? ( unRAR )
-  categories:
-    - app-arch
-  vulnerable: true
-- repo: mageia_10
-  subrepo: core/release
-  srcname: 7zip
-  binnames:
-    - 7zip
-    - 7zip-reduced
-    - 7zip-standalone
-    - 7zip-standalone-all
-  visiblename: 7zip
-  version: "25.01"
-  origversion: 25.01-2.mga10
-  status: legacy
-  summary: A file archiver
-  licenses:
-    - LGPL-2.1-or-later AND BSD-3-Clause AND BSD-2-Clause AND LicenseRef-Fedora-Public-Domain
-  categories:
-    - Archiving/Compression
-  vulnerable: true
-- repo: mageia_10
-  subrepo: core/updates
-  srcname: 7zip
-  binnames:
-    - 7zip
-    - 7zip-reduced
-    - 7zip-standalone
-    - 7zip-standalone-all
-  visiblename: 7zip
-  version: "26.02"
-  origversion: 26.02-1.mga10
-  status: outdated
-  summary: A file archiver
-  licenses:
-    - LGPL-2.1-or-later AND BSD-3-Clause AND BSD-2-Clause AND LicenseRef-Fedora-Public-Domain
-  categories:
-    - Archiving/Compression
-  vulnerable: true
-- repo: mx_21_testing
-  srcname: 7zip
-  binnames:
-    - 7zip
-    - 7zip-standalone
-  visiblename: 7zip
-  version: "24.09"
-  origversion: 24.09+dfsg-2~mx21+1
-  status: outdated
-  maintainers:
-    - stevep@mxlinux.org
-    - daissi@debian.org
-  categories:
-    - utils
-  vulnerable: true
-- repo: mx_21_testing
-  srcname: 7zip-rar
-  binnames:
-    - 7zip-rar
-  visiblename: 7zip-rar
-  version: "24.09"
-  origversion: 24.09+ds-1~mx21+1
-  status: outdated
-  maintainers:
-    - stevep@mxlinux.org
-  categories:
-    - non-free/utils
-  vulnerable: true
-- repo: mx_23_testing
-  srcname: 7zip
-  binnames:
-    - 7zip
-    - 7zip-standalone
-  visiblename: 7zip
-  version: "26.01"
-  origversion: 26.01+dfsg-2~mx23+1
-  status: outdated
-  maintainers:
-    - stevep@mxlinux.org
-    - daissi@debian.org
-  categories:
-    - utils
-  vulnerable: true
-- repo: mx_23_testing
-  srcname: 7zip-rar
-  binnames:
-    - 7zip-rar
-  visiblename: 7zip-rar
-  version: "26.01"
-  origversion: 26.01-2~mx23+1
-  status: outdated
-  maintainers:
-    - stevep@mxlinux.org
-  categories:
-    - non-free/utils
-  vulnerable: true
-- repo: nix_stable_24_05
-  srcname: _7zz-rar
-  visiblename: 7zz
-  version: "24.08"
-  origversion: null
-  status: outdated
-  summary: Command line archiver utility
-  maintainers:
-    - anna328p@gmail.com
-    - contactmeongithubinstead@proton.me
-    - hello+nixpkgs@j-k.io
-    - peter@hoeg.com
-  licenses:
-    - LGPL-2.0-or-later
-    - BSD-3-Clause
-    - Unfree
-  vulnerable: true
-- repo: nix_stable_24_11
-  srcname: _7zz
-  visiblename: 7zz
-  version: "24.09"
-  origversion: null
-  status: outdated
-  summary: Command line archiver utility
-  maintainers:
-    - anna328p@gmail.com
-    - hello+nixpkgs@j-k.io
-    - peter@hoeg.com
-  licenses:
-    - LGPL-2.0-or-later
-    - BSD-3-Clause
-  vulnerable: true
-- repo: nix_stable_24_11
-  srcname: _7zz-rar
-  visiblename: 7zz
-  version: "24.09"
-  origversion: null
-  status: outdated
-  summary: Command line archiver utility
-  maintainers:
-    - anna328p@gmail.com
-    - hello+nixpkgs@j-k.io
-    - peter@hoeg.com
-  licenses:
-    - LGPL-2.0-or-later
-    - BSD-3-Clause
-    - Unfree
-  vulnerable: true
-- repo: npackd_stable
-  srcname: org.7-zip.SevenZIP
-  binname: org.7-zip.SevenZIP
-  visiblename: 7-ZIP
-  version: "22.1"
-  origversion: null
-  status: legacy
-  licenses:
-    - 7-zip license
-  categories:
-    - Tools
-  vulnerable: true
-- repo: nix_stable_25_05
-  srcname: _7zz
-  visiblename: 7zz
-  version: "25.01"
-  origversion: null
-  status: outdated
-  summary: Command line archiver utility
-  maintainers:
-    - anna328p@gmail.com
-    - hello+nixpkgs@j-k.io
-    - peter@hoeg.com
-  licenses:
-    - LGPL-2.0-or-later
-    - BSD-3-Clause
-  vulnerable: true
-- repo: nix_stable_25_05
-  srcname: _7zz-rar
-  visiblename: 7zz
-  version: "25.01"
-  origversion: null
-  status: outdated
-  summary: Command line archiver utility
-  maintainers:
-    - anna328p@gmail.com
-    - hello+nixpkgs@j-k.io
-    - peter@hoeg.com
-  licenses:
-    - LGPL-2.0-or-later
-    - BSD-3-Clause
-    - Unfree
-  vulnerable: true
-- repo: nix_stable_25_11
-  srcname: _7zz
-  visiblename: 7zz
-  version: "25.01"
-  origversion: null
-  status: outdated
-  summary: Command line archiver utility
-  maintainers:
-    - anna328p@gmail.com
-    - hello+nixpkgs@j-k.io
-    - peter@hoeg.com
-  licenses:
-    - LGPL-2.0-or-later
-    - BSD-3-Clause
-  vulnerable: true
-- repo: nix_stable_25_11
-  srcname: _7zz-rar
-  visiblename: 7zz
-  version: "25.01"
-  origversion: null
-  status: outdated
-  summary: Command line archiver utility
-  maintainers:
-    - anna328p@gmail.com
-    - hello+nixpkgs@j-k.io
-    - peter@hoeg.com
-  licenses:
-    - LGPL-2.0-or-later
-    - BSD-3-Clause
-    - Unfree
-  vulnerable: true
-- repo: nix_stable_26_05
-  srcname: _7zz
-  visiblename: 7zz
-  version: "26.04"
-  origversion: null
-  status: outdated
-  summary: Command line version of the 7-Zip archiver utility
-  maintainers:
-    - anna328p@gmail.com
-    - hello+nixpkgs@j-k.io
-    - peter@hoeg.com
-  licenses:
-    - LGPL-2.0-or-later
-    - BSD-3-Clause
-  vulnerable: true
-- repo: nix_stable_26_05
-  srcname: _7zz-rar
-  visiblename: 7zz
-  version: "26.04"
-  origversion: null
-  status: outdated
-  summary: Command line version of the 7-Zip archiver utility
-  maintainers:
-    - anna328p@gmail.com
-    - hello+nixpkgs@j-k.io
-    - peter@hoeg.com
-  licenses:
-    - LGPL-2.0-or-later
-    - BSD-3-Clause
-    - Unfree redistributable
-  vulnerable: true
-- repo: nix_stable_26_11
-  srcname: _7zz
-  visiblename: 7zz
-  version: "26.04"
-  origversion: null
-  status: outdated
-  summary: Command line version of the 7-Zip archiver utility
-  maintainers:
-    - anna328p@gmail.com
-    - hello+nixpkgs@j-k.io
-    - peter@hoeg.com
-  licenses:
-    - LGPL-2.0-or-later
-    - BSD-3-Clause
-  vulnerable: true
-- repo: nix_stable_26_11
-  srcname: _7zz-rar
-  visiblename: 7zz
-  version: "26.04"
-  origversion: null
-  status: outdated
-  summary: Command line version of the 7-Zip archiver utility
-  maintainers:
-    - anna328p@gmail.com
-    - hello+nixpkgs@j-k.io
-    - peter@hoeg.com
-  licenses:
-    - LGPL-2.0-or-later
-    - BSD-3-Clause
-    - Unfree redistributable
-  vulnerable: true
-- repo: npackd_stable
-  srcname: org.7-zip.SevenZIP
-  binname: org.7-zip.SevenZIP
-  visiblename: 7-ZIP
-  version: "4.65"
-  origversion: null
-  status: legacy
-  licenses:
-    - 7-zip license
-  categories:
-    - Tools
-  vulnerable: true
-- repo: npackd_stable
-  srcname: org.7-zip.SevenZIPA
-  binname: org.7-zip.SevenZIPA
-  visiblename: 7-ZIP A
-  version: "4.65"
-  origversion: null
-  status: legacy
-  licenses:
-    - 7-zip license
-  categories:
-    - Tools
-  vulnerable: true
-- repo: npackd_stable
-  srcname: org.7-zip.SevenZIP
-  binname: org.7-zip.SevenZIP
-  visiblename: 7-ZIP
-  version: "9.20"
-  origversion: null
-  status: legacy
-  licenses:
-    - 7-zip license
-  categories:
-    - Tools
-  vulnerable: true
-- repo: npackd_stable
-  srcname: org.7-zip.SevenZIPA
-  binname: org.7-zip.SevenZIPA
-  visiblename: 7-ZIP A
-  version: "9.20"
-  origversion: null
-  status: legacy
-  licenses:
-    - 7-zip license
-  categories:
-    - Tools
-  vulnerable: true
-- repo: npackd_stable
-  srcname: org.7-zip.SevenZIP
-  binname: org.7-zip.SevenZIP
-  visiblename: 7-ZIP
-  version: "15.12"
-  origversion: null
-  status: legacy
-  licenses:
-    - 7-zip license
-  categories:
-    - Tools
-  vulnerable: true
-- repo: npackd_stable
-  srcname: org.7-zip.SevenZIPA
-  binname: org.7-zip.SevenZIPA
-  visiblename: 7-ZIP A
-  version: "15.12"
-  origversion: null
-  status: legacy
-  licenses:
-    - 7-zip license
-  categories:
-    - Tools
-  vulnerable: true
-- repo: npackd_stable
-  srcname: org.7-zip.SevenZIP
-  binname: org.7-zip.SevenZIP
-  visiblename: 7-ZIP
-  version: "15.14"
-  origversion: null
-  status: legacy
-  licenses:
-    - 7-zip license
-  categories:
-    - Tools
-  vulnerable: true
-- repo: npackd_stable
-  srcname: org.7-zip.SevenZIPA
-  binname: org.7-zip.SevenZIPA
-  visiblename: 7-ZIP A
-  version: "15.14"
-  origversion: null
-  status: legacy
-  licenses:
-    - 7-zip license
-  categories:
-    - Tools
-  vulnerable: true
-- repo: npackd_stable
-  srcname: org.7-zip.SevenZIP
-  binname: org.7-zip.SevenZIP
-  visiblename: 7-ZIP
-  version: "16.2"
-  origversion: null
-  status: legacy
-  licenses:
-    - 7-zip license
-  categories:
-    - Tools
-  vulnerable: true
-- repo: npackd_stable
-  srcname: org.7-zip.SevenZIPA
-  binname: org.7-zip.SevenZIPA
-  visiblename: 7-ZIP A
-  version: "16.2"
-  origversion: null
-  status: legacy
-  licenses:
-    - 7-zip license
-  categories:
-    - Tools
-  vulnerable: true
-- repo: npackd_stable
-  srcname: org.7-zip.SevenZIP
-  binname: org.7-zip.SevenZIP
-  visiblename: 7-ZIP
-  version: "16.4"
-  origversion: null
-  status: legacy
-  licenses:
-    - 7-zip license
-  categories:
-    - Tools
-  vulnerable: true
-- repo: npackd_stable
-  srcname: org.7-zip.SevenZIPA
-  binname: org.7-zip.SevenZIPA
-  visiblename: 7-ZIP A
-  version: "16.4"
-  origversion: null
-  status: legacy
-  licenses:
-    - 7-zip license
-  categories:
-    - Tools
-  vulnerable: true
-- repo: npackd_stable
-  srcname: org.7-zip.SevenZIP
-  binname: org.7-zip.SevenZIP
-  visiblename: 7-ZIP
-  version: "18.1"
-  origversion: null
-  status: legacy
-  licenses:
-    - 7-zip license
-  categories:
-    - Tools
-  vulnerable: true
-- repo: npackd_stable
-  srcname: org.7-zip.SevenZIPA
-  binname: org.7-zip.SevenZIPA
-  visiblename: 7-ZIP A
-  version: "18.1"
-  origversion: null
-  status: legacy
-  licenses:
-    - 7-zip license
-  categories:
-    - Tools
-  vulnerable: true
-- repo: npackd_stable
-  srcname: org.7-zip.SevenZIP
-  binname: org.7-zip.SevenZIP
-  visiblename: 7-ZIP
-  version: "18.5"
-  origversion: null
-  status: legacy
-  licenses:
-    - 7-zip license
-  categories:
-    - Tools
-  vulnerable: true
-- repo: npackd_stable
-  srcname: org.7-zip.SevenZIPA
-  binname: org.7-zip.SevenZIPA
-  visiblename: 7-ZIP A
-  version: "18.5"
-  origversion: null
-  status: legacy
-  licenses:
-    - 7-zip license
-  categories:
-    - Tools
-  vulnerable: true
-- repo: npackd_stable
-  srcname: org.7-zip.SevenZIP
-  binname: org.7-zip.SevenZIP
-  visiblename: 7-ZIP
-  version: "18.6"
-  origversion: null
-  status: legacy
-  licenses:
-    - 7-zip license
-  categories:
-    - Tools
-  vulnerable: true
-- repo: npackd_stable
-  srcname: org.7-zip.SevenZIPA
-  binname: org.7-zip.SevenZIPA
-  visiblename: 7-ZIP A
-  version: "18.6"
   origversion: null
   status: legacy
   licenses:
@@ -2113,7 +1145,31 @@
   srcname: org.7-zip.SevenZIP
   binname: org.7-zip.SevenZIP
   visiblename: 7-ZIP
+  version: "22.1"
+  origversion: null
+  status: legacy
+  licenses:
+    - 7-zip license
+  categories:
+    - Tools
+  vulnerable: true
+- repo: npackd_stable
+  srcname: org.7-zip.SevenZIP
+  binname: org.7-zip.SevenZIP
+  visiblename: 7-ZIP
   version: "23"
+  origversion: null
+  status: legacy
+  licenses:
+    - 7-zip license
+  categories:
+    - Tools
+  vulnerable: true
+- repo: npackd_stable
+  srcname: org.7-zip.SevenZIP
+  binname: org.7-zip.SevenZIP
+  visiblename: 7-ZIP
+  version: "23.1"
   origversion: null
   status: legacy
   licenses:
@@ -2156,6 +1212,20 @@
     - 7-zip license
   categories:
     - Tools
+  vulnerable: true
+- repo: raspbian_stable
+  subrepo: non-free
+  srcname: 7zip-rar
+  binnames:
+    - 7zip-rar
+  visiblename: 7zip-rar
+  version: "25.00"
+  origversion: 25.00+ds-1+deb13u1
+  status: outdated
+  maintainers:
+    - yokota.hgml@gmail.com
+  categories:
+    - non-free/misc
   vulnerable: true
 - repo: npackd_stable
   srcname: org.7-zip.SevenZIP
@@ -2234,6 +1304,996 @@
   binname: org.7-zip.SevenZIP
   visiblename: 7-ZIP
   version: "25"
+  origversion: null
+  status: legacy
+  licenses:
+    - 7-zip license
+  categories:
+    - Tools
+  vulnerable: true
+- repo: alpine_3_18
+  subrepo: main
+  srcname: 7zip
+  binname: 7zip
+  visiblename: 7zip
+  version: "22.01"
+  origversion: 22.01-r5
+  status: outdated
+  summary: File archiver with a high compression ratio
+  maintainers:
+    - alex_y_xu@yahoo.ca
+  licenses:
+    - LGPL-2.0-only
+  vulnerable: true
+- repo: alpine_3_18
+  subrepo: main
+  srcname: 7zip
+  binname: 7zip-doc
+  visiblename: 7zip-doc
+  version: "22.01"
+  origversion: 22.01-r5
+  status: outdated
+  summary: File archiver with a high compression ratio (documentation)
+  maintainers:
+    - alex_y_xu@yahoo.ca
+  licenses:
+    - LGPL-2.0-only
+  vulnerable: true
+- repo: alpine_3_19
+  subrepo: main
+  srcname: 7zip
+  binname: 7zip
+  visiblename: 7zip
+  version: "23.01"
+  origversion: 23.01-r0
+  status: outdated
+  summary: File archiver with a high compression ratio
+  maintainers:
+    - alex_y_xu@yahoo.ca
+  licenses:
+    - LGPL-2.0-only
+  vulnerable: true
+- repo: alpine_3_19
+  subrepo: main
+  srcname: 7zip
+  binname: 7zip-doc
+  visiblename: 7zip-doc
+  version: "23.01"
+  origversion: 23.01-r0
+  status: outdated
+  summary: File archiver with a high compression ratio (documentation)
+  maintainers:
+    - alex_y_xu@yahoo.ca
+  licenses:
+    - LGPL-2.0-only
+  vulnerable: true
+- repo: alpine_3_20
+  subrepo: main
+  srcname: 7zip
+  binname: 7zip
+  visiblename: 7zip
+  version: "23.01"
+  origversion: 23.01-r0
+  status: outdated
+  summary: File archiver with a high compression ratio
+  maintainers:
+    - alex_y_xu@yahoo.ca
+  licenses:
+    - LGPL-2.0-only
+  vulnerable: true
+- repo: alpine_3_20
+  subrepo: main
+  srcname: 7zip
+  binname: 7zip-doc
+  visiblename: 7zip-doc
+  version: "23.01"
+  origversion: 23.01-r0
+  status: outdated
+  summary: File archiver with a high compression ratio (documentation)
+  maintainers:
+    - alex_y_xu@yahoo.ca
+  licenses:
+    - LGPL-2.0-only
+  vulnerable: true
+- repo: alpine_3_21
+  subrepo: main
+  srcname: 7zip
+  binname: 7zip
+  visiblename: 7zip
+  version: "24.08"
+  origversion: 24.08-r0
+  status: outdated
+  summary: File archiver with a high compression ratio
+  maintainers:
+    - alex_y_xu@yahoo.ca
+  licenses:
+    - LGPL-2.0-only
+  vulnerable: true
+- repo: alpine_3_21
+  subrepo: main
+  srcname: 7zip
+  binname: 7zip-doc
+  visiblename: 7zip-doc
+  version: "24.08"
+  origversion: 24.08-r0
+  status: outdated
+  summary: File archiver with a high compression ratio (documentation)
+  maintainers:
+    - alex_y_xu@yahoo.ca
+  licenses:
+    - LGPL-2.0-only
+  vulnerable: true
+- repo: alpine_3_22
+  subrepo: main
+  srcname: 7zip
+  binname: 7zip
+  visiblename: 7zip
+  version: "24.09"
+  origversion: 24.09-r0
+  status: outdated
+  summary: File archiver with a high compression ratio
+  maintainers:
+    - alex_y_xu@yahoo.ca
+  licenses:
+    - LGPL-2.0-only
+  vulnerable: true
+- repo: alpine_3_22
+  subrepo: main
+  srcname: 7zip
+  binname: 7zip-doc
+  visiblename: 7zip-doc
+  version: "24.09"
+  origversion: 24.09-r0
+  status: outdated
+  summary: File archiver with a high compression ratio (documentation)
+  maintainers:
+    - alex_y_xu@yahoo.ca
+  licenses:
+    - LGPL-2.0-only
+  vulnerable: true
+- repo: alpine_3_23
+  subrepo: main
+  srcname: 7zip
+  binname: 7zip
+  visiblename: 7zip
+  version: "25.01"
+  origversion: 25.01-r0
+  status: outdated
+  summary: File archiver with a high compression ratio
+  maintainers:
+    - alex_y_xu@yahoo.ca
+  licenses:
+    - LGPL-2.0-only
+  vulnerable: true
+- repo: alpine_3_23
+  subrepo: main
+  srcname: 7zip
+  binname: 7zip-doc
+  visiblename: 7zip-doc
+  version: "25.01"
+  origversion: 25.01-r0
+  status: outdated
+  summary: File archiver with a high compression ratio (documentation)
+  maintainers:
+    - alex_y_xu@yahoo.ca
+  licenses:
+    - LGPL-2.0-only
+  vulnerable: true
+- repo: alpine_3_24
+  subrepo: main
+  srcname: 7zip
+  binname: 7zip
+  visiblename: 7zip
+  version: "26.01"
+  origversion: 26.01-r0
+  status: outdated
+  summary: File archiver with a high compression ratio
+  maintainers:
+    - fallback-mnt-alpine@repology
+  licenses:
+    - LGPL-2.0-only
+  vulnerable: true
+- repo: alpine_3_24
+  subrepo: main
+  srcname: 7zip
+  binname: 7zip-doc
+  visiblename: 7zip-doc
+  version: "26.01"
+  origversion: 26.01-r0
+  status: outdated
+  summary: File archiver with a high compression ratio (documentation)
+  maintainers:
+    - fallback-mnt-alpine@repology
+  licenses:
+    - LGPL-2.0-only
+  vulnerable: true
+- repo: alt_p11
+  srcname: 7-zip
+  binnames:
+    - 7-zip
+    - 7-zip-debuginfo
+  visiblename: 7-zip
+  version: "26.04"
+  origversion: 26.04-alt1
+  status: outdated
+  summary: Official 7-zip for linux, the file archiver with a high compression ratio
+  maintainers:
+    - lav@altlinux.org
+  licenses:
+    - LGPLv2+ with UnRAR-exception
+  categories:
+    - Archiving/Compression
+  vulnerable: true
+- repo: altsisyphus
+  srcname: 7-zip
+  binnames:
+    - 7-zip
+    - 7-zip-debuginfo
+  visiblename: 7-zip
+  version: "26.04"
+  origversion: 26.04-alt1
+  status: outdated
+  summary: Official 7-zip for linux, the file archiver with a high compression ratio
+  maintainers:
+    - lav@altlinux.org
+  licenses:
+    - LGPLv2+ with UnRAR-exception
+  categories:
+    - Archiving/Compression
+  vulnerable: true
+- repo: mx_21_testing
+  srcname: 7zip-rar
+  binnames:
+    - 7zip-rar
+  visiblename: 7zip-rar
+  version: "24.09"
+  origversion: 24.09+ds-1~mx21+1
+  status: outdated
+  maintainers:
+    - stevep@mxlinux.org
+  categories:
+    - non-free/utils
+  vulnerable: true
+- repo: apertis_v2026
+  subrepo: v2026/development
+  srcname: 7zip
+  binnames:
+    - 7zip
+    - 7zip-standalone
+  visiblename: 7zip
+  version: "25.01"
+  origversion: 25.01+dfsg-1~deb13u2+apertis0
+  status: outdated
+  maintainers:
+    - yokota.hgml@gmail.com
+    - daissi@debian.org
+  vulnerable: true
+- repo: apertis_v2027
+  subrepo: v2027dev1/development
+  srcname: 7zip
+  binnames:
+    - 7zip
+    - 7zip-standalone
+  visiblename: 7zip
+  version: "25.01"
+  origversion: 25.01+dfsg-1~deb13u1+apertis0
+  status: outdated
+  maintainers:
+    - yokota.hgml@gmail.com
+    - daissi@debian.org
+  vulnerable: true
+- repo: nix_stable_24_11
+  srcname: _7zz
+  visiblename: 7zz
+  version: "24.09"
+  origversion: null
+  status: outdated
+  summary: Command line archiver utility
+  maintainers:
+    - anna328p@gmail.com
+    - hello+nixpkgs@j-k.io
+    - peter@hoeg.com
+  licenses:
+    - LGPL-2.0-or-later
+    - BSD-3-Clause
+  vulnerable: true
+- repo: aur
+  srcname: 7zip-docs
+  binname: 7zip-docs
+  visiblename: 7zip-docs
+  version: "26.02"
+  origversion: 26.02-1
+  status: outdated
+  summary: HTML documentation for the 7-Zip file archiver
+  maintainers:
+    - tblue@aur
+  licenses:
+    - BSD-3-Clause
+    - LGPL-2.1-or-later
+    - LicenseRef-UnRAR
+  vulnerable: true
+- repo: chocolatey
+  binname: 7zip.commandline
+  visiblename: '[Deprecated] 7-Zip (Portable, CommandLine)'
+  version: 16.02.0.20170209
+  origversion: null
+  status: outdated
+  summary: 7-Zip is a file archiver with a high compression ratio.
+  vulnerable: true
+- repo: debian_12
+  subrepo: bookworm-security/main
+  srcname: 7zip
+  binnames:
+    - 7zip
+  visiblename: 7zip
+  version: 22.01+really26.02
+  origversion: 22.01+really26.02+dfsg-0+deb12u1
+  status: outdated
+  maintainers:
+    - yokota.hgml@gmail.com
+    - daissi@debian.org
+  categories:
+    - misc
+  vulnerable: true
+- repo: debian_12
+  subrepo: bookworm/main
+  srcname: 7zip
+  binnames:
+    - 7zip
+  visiblename: 7zip
+  version: 22.01+really26.01
+  origversion: 22.01+really26.01+dfsg-0+deb12u1
+  status: legacy
+  maintainers:
+    - yokota.hgml@gmail.com
+    - daissi@debian.org
+  categories:
+    - misc
+  vulnerable: true
+- repo: debian_12_backports
+  subrepo: bookworm-backports/main
+  srcname: 7zip
+  binnames:
+    - 7zip
+    - 7zip-standalone
+  visiblename: 7zip
+  version: "25.01"
+  origversion: 25.01+dfsg-1~deb13u1~bpo12+1
+  status: outdated
+  maintainers:
+    - yokota.hgml@gmail.com
+    - daissi@debian.org
+  categories:
+    - misc
+  vulnerable: true
+- repo: debian_12_backports
+  subrepo: bookworm-backports/non-free
+  srcname: 7zip-rar
+  binnames:
+    - 7zip-rar
+  visiblename: 7zip-rar
+  version: "25.00"
+  origversion: 25.00+ds-1+deb13u1~bpo12+1
+  status: outdated
+  maintainers:
+    - yokota.hgml@gmail.com
+  categories:
+    - non-free/misc
+  vulnerable: true
+- repo: debian_13
+  subrepo: trixie/non-free
+  srcname: 7zip-rar
+  binnames:
+    - 7zip-rar
+  visiblename: 7zip-rar
+  version: "25.00"
+  origversion: 25.00+ds-1+deb13u1
+  status: outdated
+  maintainers:
+    - yokota.hgml@gmail.com
+  categories:
+    - non-free/misc
+  vulnerable: true
+- repo: debian_13
+  subrepo: trixie/main
+  srcname: 7zip
+  binnames:
+    - 7zip
+    - 7zip-standalone
+  visiblename: 7zip
+  version: "25.01"
+  origversion: 25.01+dfsg-1~deb13u2
+  status: outdated
+  maintainers:
+    - yokota.hgml@gmail.com
+    - daissi@debian.org
+  categories:
+    - misc
+  vulnerable: true
+- repo: mx_23_testing
+  srcname: 7zip-rar
+  binnames:
+    - 7zip-rar
+  visiblename: 7zip-rar
+  version: "26.01"
+  origversion: 26.01-2~mx23+1
+  status: outdated
+  maintainers:
+    - stevep@mxlinux.org
+  categories:
+    - non-free/utils
+  vulnerable: true
+- repo: deepin_23
+  subrepo: community
+  srcname: 7zip
+  binnames:
+    - 7zip
+    - 7zip-standalone
+  visiblename: 7zip
+  version: "23.01"
+  origversion: 23.01+dfsg-6
+  status: outdated
+  maintainers:
+    - yokota.hgml@gmail.com
+    - daissi@debian.org
+  categories:
+    - utils
+  vulnerable: true
+- repo: deepin_25
+  subrepo: community
+  srcname: 7zip
+  binnames:
+    - 7zip
+    - 7zip-standalone
+  visiblename: 7zip
+  version: "26.02"
+  origversion: 26.02+dfsg-2deepin4
+  status: outdated
+  maintainers:
+    - yokota.hgml@gmail.com
+    - daissi@debian.org
+  vulnerable: true
+- repo: fedora_43
+  subrepo: release
+  srcname: 7zip
+  binnames:
+    - 7zip
+    - 7zip-reduced
+    - 7zip-standalone
+    - 7zip-standalone-all
+  visiblename: 7zip
+  version: "24.09"
+  origversion: 24.09-6.fc43
+  status: legacy
+  summary: A file archiver
+  licenses:
+    - LGPL-2.1-or-later AND BSD-3-Clause AND BSD-2-Clause AND LicenseRef-Fedora-Public-Domain
+  categories:
+    - Unspecified
+  vulnerable: true
+- repo: fedora_44
+  subrepo: release
+  srcname: 7zip
+  binnames:
+    - 7zip
+    - 7zip-reduced
+    - 7zip-standalone
+    - 7zip-standalone-all
+  visiblename: 7zip
+  version: "25.01"
+  origversion: 25.01-5.fc44
+  status: legacy
+  summary: A file archiver
+  licenses:
+    - LGPL-2.1-or-later AND BSD-3-Clause AND BSD-2-Clause AND LicenseRef-Fedora-Public-Domain
+  categories:
+    - Unspecified
+  vulnerable: true
+- repo: fedora_45
+  subrepo: release
+  srcname: 7zip
+  binnames:
+    - 7zip
+    - 7zip-reduced
+    - 7zip-standalone
+    - 7zip-standalone-all
+  visiblename: 7zip
+  version: "26.03"
+  origversion: 26.03-1.fc45
+  status: legacy
+  summary: A file archiver
+  licenses:
+    - LGPL-2.1-or-later AND BSD-3-Clause AND BSD-2-Clause AND LicenseRef-Fedora-Public-Domain
+  categories:
+    - Unspecified
+  vulnerable: true
+- repo: mx_23_testing
+  srcname: 7zip
+  binnames:
+    - 7zip
+    - 7zip-standalone
+  visiblename: 7zip
+  version: "26.01"
+  origversion: 26.01+dfsg-2~mx23+1
+  status: outdated
+  maintainers:
+    - stevep@mxlinux.org
+    - daissi@debian.org
+  categories:
+    - utils
+  vulnerable: true
+- repo: gnuguix
+  srcname: 7zip
+  binname: 7zip
+  visiblename: 7zip
+  version: "26.04"
+  origversion: null
+  status: outdated
+  summary: 7-zip file archiver
+  vulnerable: true
+- repo: gobolinux
+  srcname: 7Zip
+  visiblename: 7Zip
+  version: 25.00_bin
+  origversion: null
+  status: outdated
+  summary: File archiver with a high compression ratio
+  licenses:
+    - LGPL-2.1-or-later/public domain
+  vulnerable: true
+- repo: liguros_stable
+  srcname: app-arch/7zip
+  visiblename: app-arch/7zip
+  version: "25.01"
+  origversion: null
+  status: outdated
+  summary: Free file archiver for extremely high compression
+  maintainers:
+    - nrk@disroot.org
+    - arthurzam@gentoo.org
+    - sam@gentoo.org
+  licenses:
+    - LGPL-2 BSD rar? ( unRAR )
+  categories:
+    - app-arch
+  vulnerable: true
+- repo: mageia_10
+  subrepo: core/updates
+  srcname: 7zip
+  binnames:
+    - 7zip
+    - 7zip-reduced
+    - 7zip-standalone
+    - 7zip-standalone-all
+  visiblename: 7zip
+  version: "26.02"
+  origversion: 26.02-1.mga10
+  status: outdated
+  summary: A file archiver
+  licenses:
+    - LGPL-2.1-or-later AND BSD-3-Clause AND BSD-2-Clause AND LicenseRef-Fedora-Public-Domain
+  categories:
+    - Archiving/Compression
+  vulnerable: true
+- repo: nix_stable_24_11
+  srcname: _7zz-rar
+  visiblename: 7zz
+  version: "24.09"
+  origversion: null
+  status: outdated
+  summary: Command line archiver utility
+  maintainers:
+    - anna328p@gmail.com
+    - hello+nixpkgs@j-k.io
+    - peter@hoeg.com
+  licenses:
+    - LGPL-2.0-or-later
+    - BSD-3-Clause
+    - Unfree
+  vulnerable: true
+- repo: mageia_10
+  subrepo: core/release
+  srcname: 7zip
+  binnames:
+    - 7zip
+    - 7zip-reduced
+    - 7zip-standalone
+    - 7zip-standalone-all
+  visiblename: 7zip
+  version: "25.01"
+  origversion: 25.01-2.mga10
+  status: legacy
+  summary: A file archiver
+  licenses:
+    - LGPL-2.1-or-later AND BSD-3-Clause AND BSD-2-Clause AND LicenseRef-Fedora-Public-Domain
+  categories:
+    - Archiving/Compression
+  vulnerable: true
+- repo: mx_21_testing
+  srcname: 7zip
+  binnames:
+    - 7zip
+    - 7zip-standalone
+  visiblename: 7zip
+  version: "24.09"
+  origversion: 24.09+dfsg-2~mx21+1
+  status: outdated
+  maintainers:
+    - stevep@mxlinux.org
+    - daissi@debian.org
+  categories:
+    - utils
+  vulnerable: true
+- repo: mx_25_testing
+  srcname: 7zip
+  binnames:
+    - 7zip
+    - 7zip-standalone
+  visiblename: 7zip
+  version: "26.01"
+  origversion: 26.01+dfsg-2~mx25+1
+  status: outdated
+  maintainers:
+    - stevep@mxlinux.org
+    - daissi@debian.org
+  categories:
+    - utils
+  vulnerable: true
+- repo: mx_25_testing
+  srcname: 7zip-rar
+  binnames:
+    - 7zip-rar
+  visiblename: 7zip-rar
+  version: "26.01"
+  origversion: 26.01-2~mx25+1
+  status: outdated
+  maintainers:
+    - stevep@mxlinux.org
+  categories:
+    - non-free/utils
+  vulnerable: true
+- repo: nix_stable_24_05
+  srcname: _7zz
+  visiblename: 7zz
+  version: "24.08"
+  origversion: null
+  status: outdated
+  summary: Command line archiver utility
+  maintainers:
+    - anna328p@gmail.com
+    - contactmeongithubinstead@proton.me
+    - hello+nixpkgs@j-k.io
+    - peter@hoeg.com
+  licenses:
+    - LGPL-2.0-or-later
+    - BSD-3-Clause
+  vulnerable: true
+- repo: nix_stable_24_05
+  srcname: _7zz-rar
+  visiblename: 7zz
+  version: "24.08"
+  origversion: null
+  status: outdated
+  summary: Command line archiver utility
+  maintainers:
+    - anna328p@gmail.com
+    - contactmeongithubinstead@proton.me
+    - hello+nixpkgs@j-k.io
+    - peter@hoeg.com
+  licenses:
+    - LGPL-2.0-or-later
+    - BSD-3-Clause
+    - Unfree
+  vulnerable: true
+- repo: nix_stable_25_05
+  srcname: _7zz
+  visiblename: 7zz
+  version: "25.01"
+  origversion: null
+  status: outdated
+  summary: Command line archiver utility
+  maintainers:
+    - anna328p@gmail.com
+    - hello+nixpkgs@j-k.io
+    - peter@hoeg.com
+  licenses:
+    - LGPL-2.0-or-later
+    - BSD-3-Clause
+  vulnerable: true
+- repo: nix_stable_25_05
+  srcname: _7zz-rar
+  visiblename: 7zz
+  version: "25.01"
+  origversion: null
+  status: outdated
+  summary: Command line archiver utility
+  maintainers:
+    - anna328p@gmail.com
+    - hello+nixpkgs@j-k.io
+    - peter@hoeg.com
+  licenses:
+    - LGPL-2.0-or-later
+    - BSD-3-Clause
+    - Unfree
+  vulnerable: true
+- repo: nix_stable_25_11
+  srcname: _7zz
+  visiblename: 7zz
+  version: "25.01"
+  origversion: null
+  status: outdated
+  summary: Command line archiver utility
+  maintainers:
+    - anna328p@gmail.com
+    - hello+nixpkgs@j-k.io
+    - peter@hoeg.com
+  licenses:
+    - LGPL-2.0-or-later
+    - BSD-3-Clause
+  vulnerable: true
+- repo: nix_stable_25_11
+  srcname: _7zz-rar
+  visiblename: 7zz
+  version: "25.01"
+  origversion: null
+  status: outdated
+  summary: Command line archiver utility
+  maintainers:
+    - anna328p@gmail.com
+    - hello+nixpkgs@j-k.io
+    - peter@hoeg.com
+  licenses:
+    - LGPL-2.0-or-later
+    - BSD-3-Clause
+    - Unfree
+  vulnerable: true
+- repo: nix_stable_26_05
+  srcname: _7zz
+  visiblename: 7zz
+  version: "26.04"
+  origversion: null
+  status: outdated
+  summary: Command line version of the 7-Zip archiver utility
+  maintainers:
+    - anna328p@gmail.com
+    - hello+nixpkgs@j-k.io
+    - peter@hoeg.com
+  licenses:
+    - LGPL-2.0-or-later
+    - BSD-3-Clause
+  vulnerable: true
+- repo: nix_stable_26_05
+  srcname: _7zz-rar
+  visiblename: 7zz
+  version: "26.04"
+  origversion: null
+  status: outdated
+  summary: Command line version of the 7-Zip archiver utility
+  maintainers:
+    - anna328p@gmail.com
+    - hello+nixpkgs@j-k.io
+    - peter@hoeg.com
+  licenses:
+    - LGPL-2.0-or-later
+    - BSD-3-Clause
+    - Unfree redistributable
+  vulnerable: true
+- repo: nix_stable_26_11
+  srcname: _7zz
+  visiblename: 7zz
+  version: "26.04"
+  origversion: null
+  status: outdated
+  summary: Command line version of the 7-Zip archiver utility
+  maintainers:
+    - anna328p@gmail.com
+    - hello+nixpkgs@j-k.io
+    - peter@hoeg.com
+  licenses:
+    - LGPL-2.0-or-later
+    - BSD-3-Clause
+  vulnerable: true
+- repo: nix_stable_26_11
+  srcname: _7zz-rar
+  visiblename: 7zz
+  version: "26.04"
+  origversion: null
+  status: outdated
+  summary: Command line version of the 7-Zip archiver utility
+  maintainers:
+    - anna328p@gmail.com
+    - hello+nixpkgs@j-k.io
+    - peter@hoeg.com
+  licenses:
+    - LGPL-2.0-or-later
+    - BSD-3-Clause
+    - Unfree redistributable
+  vulnerable: true
+- repo: npackd_stable
+  srcname: org.7-zip.SevenZIP
+  binname: org.7-zip.SevenZIP
+  visiblename: 7-ZIP
+  version: "4.65"
+  origversion: null
+  status: legacy
+  licenses:
+    - 7-zip license
+  categories:
+    - Tools
+  vulnerable: true
+- repo: npackd_stable
+  srcname: org.7-zip.SevenZIPA
+  binname: org.7-zip.SevenZIPA
+  visiblename: 7-ZIP A
+  version: "4.65"
+  origversion: null
+  status: legacy
+  licenses:
+    - 7-zip license
+  categories:
+    - Tools
+  vulnerable: true
+- repo: npackd_stable
+  srcname: org.7-zip.SevenZIP
+  binname: org.7-zip.SevenZIP
+  visiblename: 7-ZIP
+  version: "9.20"
+  origversion: null
+  status: legacy
+  licenses:
+    - 7-zip license
+  categories:
+    - Tools
+  vulnerable: true
+- repo: npackd_stable
+  srcname: org.7-zip.SevenZIPA
+  binname: org.7-zip.SevenZIPA
+  visiblename: 7-ZIP A
+  version: "9.20"
+  origversion: null
+  status: legacy
+  licenses:
+    - 7-zip license
+  categories:
+    - Tools
+  vulnerable: true
+- repo: npackd_stable
+  srcname: org.7-zip.SevenZIP
+  binname: org.7-zip.SevenZIP
+  visiblename: 7-ZIP
+  version: "15.12"
+  origversion: null
+  status: legacy
+  licenses:
+    - 7-zip license
+  categories:
+    - Tools
+  vulnerable: true
+- repo: npackd_stable
+  srcname: org.7-zip.SevenZIPA
+  binname: org.7-zip.SevenZIPA
+  visiblename: 7-ZIP A
+  version: "15.12"
+  origversion: null
+  status: legacy
+  licenses:
+    - 7-zip license
+  categories:
+    - Tools
+  vulnerable: true
+- repo: npackd_stable
+  srcname: org.7-zip.SevenZIP
+  binname: org.7-zip.SevenZIP
+  visiblename: 7-ZIP
+  version: "15.14"
+  origversion: null
+  status: legacy
+  licenses:
+    - 7-zip license
+  categories:
+    - Tools
+  vulnerable: true
+- repo: npackd_stable
+  srcname: org.7-zip.SevenZIPA
+  binname: org.7-zip.SevenZIPA
+  visiblename: 7-ZIP A
+  version: "15.14"
+  origversion: null
+  status: legacy
+  licenses:
+    - 7-zip license
+  categories:
+    - Tools
+  vulnerable: true
+- repo: npackd_stable
+  srcname: org.7-zip.SevenZIP
+  binname: org.7-zip.SevenZIP
+  visiblename: 7-ZIP
+  version: "16.2"
+  origversion: null
+  status: legacy
+  licenses:
+    - 7-zip license
+  categories:
+    - Tools
+  vulnerable: true
+- repo: npackd_stable
+  srcname: org.7-zip.SevenZIPA
+  binname: org.7-zip.SevenZIPA
+  visiblename: 7-ZIP A
+  version: "16.2"
+  origversion: null
+  status: legacy
+  licenses:
+    - 7-zip license
+  categories:
+    - Tools
+  vulnerable: true
+- repo: npackd_stable
+  srcname: org.7-zip.SevenZIP
+  binname: org.7-zip.SevenZIP
+  visiblename: 7-ZIP
+  version: "16.4"
+  origversion: null
+  status: legacy
+  licenses:
+    - 7-zip license
+  categories:
+    - Tools
+  vulnerable: true
+- repo: npackd_stable
+  srcname: org.7-zip.SevenZIPA
+  binname: org.7-zip.SevenZIPA
+  visiblename: 7-ZIP A
+  version: "16.4"
+  origversion: null
+  status: legacy
+  licenses:
+    - 7-zip license
+  categories:
+    - Tools
+  vulnerable: true
+- repo: npackd_stable
+  srcname: org.7-zip.SevenZIP
+  binname: org.7-zip.SevenZIP
+  visiblename: 7-ZIP
+  version: "18.1"
+  origversion: null
+  status: legacy
+  licenses:
+    - 7-zip license
+  categories:
+    - Tools
+  vulnerable: true
+- repo: npackd_stable
+  srcname: org.7-zip.SevenZIPA
+  binname: org.7-zip.SevenZIPA
+  visiblename: 7-ZIP A
+  version: "18.1"
+  origversion: null
+  status: legacy
+  licenses:
+    - 7-zip license
+  categories:
+    - Tools
+  vulnerable: true
+- repo: npackd_stable
+  srcname: org.7-zip.SevenZIP
+  binname: org.7-zip.SevenZIP
+  visiblename: 7-ZIP
+  version: "18.5"
+  origversion: null
+  status: legacy
+  licenses:
+    - 7-zip license
+  categories:
+    - Tools
+  vulnerable: true
+- repo: npackd_stable
+  srcname: org.7-zip.SevenZIPA
+  binname: org.7-zip.SevenZIPA
+  visiblename: 7-ZIP A
+  version: "18.5"
   origversion: null
   status: legacy
   licenses:
@@ -2895,6 +2955,20 @@
     - Unspecified
   vulnerable: true
 - repo: parrot
+  subrepo: parrot-updates/non-free
+  srcname: 7zip-rar
+  binnames:
+    - 7zip-rar
+  visiblename: 7zip-rar
+  version: "25.00"
+  origversion: 25.00+ds-1+deb13u1
+  status: outdated
+  maintainers:
+    - yokota.hgml@gmail.com
+  categories:
+    - non-free/misc
+  vulnerable: true
+- repo: parrot
   subrepo: parrot/main
   srcname: 7zip
   binnames:
@@ -2909,20 +2983,6 @@
     - daissi@debian.org
   categories:
     - misc
-  vulnerable: true
-- repo: parrot
-  subrepo: parrot-updates/non-free
-  srcname: 7zip-rar
-  binnames:
-    - 7zip-rar
-  visiblename: 7zip-rar
-  version: "25.00"
-  origversion: 25.00+ds-1+deb13u1
-  status: outdated
-  maintainers:
-    - yokota.hgml@gmail.com
-  categories:
-    - non-free/misc
   vulnerable: true
 - repo: parrot
   subrepo: parrot/non-free
@@ -2995,6 +3055,37 @@
     - daissi@debian.org
   categories:
     - utils
+  vulnerable: true
+- repo: raspbian_oldstable
+  subrepo: main
+  srcname: 7zip
+  binnames:
+    - 7zip
+  visiblename: 7zip
+  version: 22.01+really26.02
+  origversion: 22.01+really26.02+dfsg-0+deb12u1
+  status: outdated
+  maintainers:
+    - yokota.hgml@gmail.com
+    - daissi@debian.org
+  categories:
+    - misc
+  vulnerable: true
+- repo: raspbian_stable
+  subrepo: main
+  srcname: 7zip
+  binnames:
+    - 7zip
+    - 7zip-standalone
+  visiblename: 7zip
+  version: "25.01"
+  origversion: 25.01+dfsg-1~deb13u2
+  status: outdated
+  maintainers:
+    - yokota.hgml@gmail.com
+    - daissi@debian.org
+  categories:
+    - misc
   vulnerable: true
 - repo: reactos
   srcname: 7zip
@@ -3243,21 +3334,6 @@
   summary: HTML documentation for the 7-Zip file archiver
   maintainers:
     - tblue@aur
-  licenses:
-    - BSD-3-Clause
-    - LGPL-2.1-or-later
-    - LicenseRef-UnRAR
-  vulnerable: true
-- repo: vaur
-  srcname: 7zip-natspec
-  binname: 7zip-natspec
-  visiblename: 7zip-natspec
-  version: "25.01"
-  origversion: 25.01-2
-  status: outdated
-  summary: File archiver for extremely high compression, using libnatspec patch
-  maintainers:
-    - buzztaiki@aur
   licenses:
     - BSD-3-Clause
     - LGPL-2.1-or-later
