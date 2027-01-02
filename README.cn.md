@@ -37,22 +37,22 @@ x install 7zip
 
 ## 流行度
 
-- **Star**: 4,978 · **Fork**: 568 · **开放 issue**: 259 · **贡献者**: 1
+- **Star**: 4,993 · **Fork**: 572 · **开放 issue**: 260 · **贡献者**: 1
 
 ## 累计统计
 
-- **发布数**: 19 · **已合并 PR**: 0 · **开放 PR**: 42 · **已关闭 issue**: 50 · **开放 issue**: 209 · **提交数**: 23
+- **发布数**: 19 · **已合并 PR**: 0 · **开放 PR**: 42 · **已关闭 issue**: 50 · **开放 issue**: 210 · **提交数**: 23
 
 ## 最近活动
 
 | 时间窗口 | 起始 | 发布 | 已合并 PR | 开放 PR | 已关闭 issue | 开放 issue | 提交 |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-12-02 | 1 | 0 | 7 | 0 | 7 | 1 |
-| last60d | 2026-11-02 | 2 | 0 | 13 | 2 | 35 | 5 |
-| 90d | 2026-10-03 | 4 | 0 | 17 | 4 | 45 | 7 |
-| last180d | 2026-07-05 | 5 | 0 | 23 | 5 | 58 | 8 |
-| 360d | 2026-01-06 | 8 | 0 | 29 | 12 | 96 | 11 |
-| last720d | 2025-01-11 | 10 | 0 | 39 | 31 | 165 | 13 |
+| 30d | 2026-12-03 | 1 | 0 | 7 | 0 | 7 | 1 |
+| last60d | 2026-11-03 | 2 | 0 | 13 | 2 | 36 | 5 |
+| 90d | 2026-10-04 | 4 | 0 | 17 | 4 | 46 | 7 |
+| last180d | 2026-07-06 | 5 | 0 | 23 | 5 | 58 | 8 |
+| 360d | 2026-01-07 | 8 | 0 | 29 | 12 | 97 | 11 |
+| last720d | 2025-01-12 | 10 | 0 | 39 | 31 | 166 | 13 |
 
 ## Release 资产
 
@@ -76,6 +76,25 @@ x install 7zip
 | [7zr.exe](https://github.com/ip7z/7zip/releases/download/26.07/7zr.exe) | 587.5 KiB | `other` |
 | [lzma2607.7z](https://github.com/ip7z/7zip/releases/download/26.07/lzma2607.7z) | 1.7 MiB | `other` |
 
+## 发行版状态
+
+在 [repology.org](https://repology.org/project/7zip) 上共有 **257** 个发行版报告此项目。**23** 个 ✅ 已是最新上游版本，**142** 个 ⚠️ 使用旧版本。
+
+| 发行版 | 版本 | 状态 |
+|--------|------|------|
+| Debian unstable | `26.06` | 🪦 legacy |
+| Debian 14 | `26.06` | ⚠️ outdated |
+| Debian 13 | `25.00` | ⚠️ outdated |
+| Ubuntu 26.04 LTS | `26.00` | ⚠️ outdated |
+| Ubuntu 24.04 LTS | `23.01` | ⚠️ outdated |
+| Arch | `26.06` | ⚠️ outdated |
+| Homebrew | `26.07` | ✅ latest |
+| Fedora rawhide | `26.06` | ⚠️ outdated |
+| Nix unstable | `26.06` | ⚠️ outdated |
+| Void | `26.06` | ⚠️ outdated |
+| Alpine edge | `26.06` | ⚠️ outdated |
+| openSUSE Tumbleweed | `26.04` | ⚠️ outdated |
+
 ## 改进这些数据
 
 7zip 的安装元数据由 [x-cmd/install](https://github.com/x-cmd/install) 索引维护——这是一份由 x-cmd 在安装时读取的精选 YAML 包列表。如果 `7zip` 缺失、过期，或安装行为有问题，欢迎在该 repo 提 issue 或 PR：
@@ -85,4 +104,4 @@ x install 7zip
 
 本页面的数据（card / loc / scorecard / release）由 [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) 自动采集，每日重新生成。**安装行为**（版本选择、平台差异、依赖处理）的改进应提交到上游索引。
 
-_数据快照: `data/card/270101.yml` · 2027-01-01T07:48:55Z._
+_数据快照: `data/card/270102.yml` · 2027-01-02T07:18:11Z._
